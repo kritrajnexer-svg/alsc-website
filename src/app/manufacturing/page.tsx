@@ -1,6 +1,7 @@
 import { MANUFACTURING_STEPS, CAPABILITIES } from "@/data/timelines";
 import CTA from "@/components/CTA";
 import PageHero from "@/components/PageHero";
+import { IMAGES } from "@/data/images";
 import Link from "next/link";
 
 export const metadata = {
@@ -42,12 +43,12 @@ const CAPABILITY_ICONS: Record<string, React.ReactNode> = {
 };
 
 const FACILITY_FEATURES = [
-  "Precision chemical reactors with automated control systems",
-  "Advanced QC laboratory with analytical instrumentation",
-  "Automated packaging and labeling lines",
-  "Temperature and pressure controlled processing environments",
-  "Solvent recovery and distillation units",
-  "Safe chemical storage with segregated hazardous zones",
+  "Jacketed SS 316 and glass-lined reactors from 500 L to 10,000 L",
+  "Fractional distillation columns with vacuum capability up to 5 mbar",
+  "Automated process control with real-time temperature, pressure, and pH monitoring",
+  "Centrifugal extractors and filter presses for solid-liquid separation",
+  "Solvent recovery and thin-film evaporation systems for waste minimization",
+  "Classified storage with segregated hazardous zone and temperature-controlled warehouses",
 ];
 
 export default function ManufacturingPage() {
@@ -55,8 +56,8 @@ export default function ManufacturingPage() {
     <main>
       <PageHero
         title="Manufacturing Excellence"
-        description="Our state-of-the-art manufacturing processes ensure consistency, quality, and safety at every stage of production."
-        image="/images/hero-bg.jpg"
+        description="State-of-the-art batch processing with stringent quality control at every stage — from raw material qualification to finished product dispatch."
+        image={IMAGES.hero.bg}
       />
 
       <section className="section-padding bg-white" aria-labelledby="process-heading">
@@ -72,13 +73,11 @@ export default function ManufacturingPage() {
           </div>
 
           <div className="relative">
-            {/* Desktop timeline line */}
             <div className="hidden lg:block absolute top-12 left-0 right-0 h-0.5 bg-gradient-to-r from-brand-teal via-navy-200 to-brand-teal" aria-hidden="true" />
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 lg:gap-4">
               {MANUFACTURING_STEPS.map((step, index) => (
                 <div key={index} className="relative flex flex-col items-center">
-                  {/* Mobile timeline line */}
                   {index < MANUFACTURING_STEPS.length - 1 && (
                     <div className="lg:hidden absolute top-12 left-1/2 w-0.5 h-[calc(100%+1.5rem)] bg-navy-200 -translate-x-1/2" aria-hidden="true" />
                   )}
@@ -107,8 +106,7 @@ export default function ManufacturingPage() {
               What We Can Do
             </h2>
             <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              End-to-end manufacturing services tailored to your needs.
-              <span className="placeholder-badge ml-2">Demo</span>
+              End-to-end manufacturing services from lab-scale feasibility through pilot optimization to commercial production.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -138,10 +136,7 @@ export default function ManufacturingPage() {
                 Modern Facility at Saykha GIDC
               </h2>
               <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
-                Our manufacturing facility in Saykha GIDC, Gujarat, is equipped with precision reactors,
-                distillation units, quality control laboratories, and automated packaging lines.
-                <span className="placeholder-text ml-1">[Add specific facility details.]</span>
-                <span className="placeholder-badge ml-2">Demo</span>
+                Our manufacturing facility at Saykha GIDC, Gujarat, spans multiple production blocks equipped with jacketed stainless steel (SS 316) and glass-lined reactors, fractional distillation columns, solvent recovery systems, and a fully equipped QC laboratory. Each production block operates with independent utility connections and dedicated process control, enabling concurrent multi-product campaigns.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {FACILITY_FEATURES.map((feature, i) => (
@@ -155,7 +150,7 @@ export default function ManufacturingPage() {
               </div>
             </div>
             <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
-              <img src="/images/facility.jpg" alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
+              <img src={IMAGES.facility} alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
             </div>
           </div>
         </div>

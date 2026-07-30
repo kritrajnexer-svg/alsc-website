@@ -1,5 +1,6 @@
 import { PRODUCTS, PRODUCT_CATEGORIES } from "@/data/products";
 import PageHero from "@/components/PageHero";
+import { IMAGES } from "@/data/images";
 import Link from "next/link";
 
 export const metadata = {
@@ -12,8 +13,8 @@ export default function ProductsPage() {
     <main>
       <PageHero
         title="Our Products"
-        description="A comprehensive range of specialty chemicals for diverse industrial applications."
-        image="/images/hero-bg.jpg"
+        description="High-purity specialty chemicals for pharmaceutical, agrochemical, industrial, and coating applications. Batch consistency backed by comprehensive analytical documentation."
+        image={IMAGES.hero.bg}
       />
 
       <section className="section-padding bg-white" aria-labelledby="catalog-heading">
@@ -24,7 +25,7 @@ export default function ProductsPage() {
               Browse Our Range
             </h2>
             <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              High-quality specialty chemicals for pharmaceutical, agrochemical, industrial, and coating applications.
+              Manufactured under controlled conditions with rigorous QC release testing including GC, HPLC, FTIR, and Karl Fischer analysis.
             </p>
           </div>
 
@@ -105,8 +106,7 @@ export default function ProductsPage() {
               Need a Custom Solution?
             </h2>
             <p className="text-body-lg text-navy-500 mb-8">
-              We offer custom synthesis and contract manufacturing services tailored to your specific requirements.
-              <span className="placeholder-badge ml-2">Demo</span>
+              We offer custom synthesis and contract manufacturing services from gram-scale feasibility studies through pilot plant optimization to metric-ton commercial production. Our R&D team specializes in route selection, process intensification, and impurity profiling to deliver cost-effective solutions meeting your exact specifications.
             </p>
             <Link
               href="/contact"

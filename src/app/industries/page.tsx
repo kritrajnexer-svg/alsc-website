@@ -1,5 +1,6 @@
 import { INDUSTRIES } from "@/data/industries";
 import PageHero from "@/components/PageHero";
+import { IMAGES } from "@/data/images";
 import Link from "next/link";
 
 export const metadata = {
@@ -45,8 +46,8 @@ export default function IndustriesPage() {
     <main>
       <PageHero
         title="Industries We Serve"
-        description="Delivering specialty chemical solutions across a wide range of sectors."
-        image="/images/hero-bg.jpg"
+        description="Delivering high-purity specialty chemical solutions across pharmaceutical, agrochemical, textile, oil and gas, construction, and coatings sectors."
+        image={IMAGES.hero.bg}
       />
 
       <section className="section-padding bg-white" aria-labelledby="grid-heading">
@@ -57,7 +58,7 @@ export default function IndustriesPage() {
               Solutions for Every Industry
             </h2>
             <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              From pharmaceuticals to construction, our specialty chemicals power progress across sectors.
+              Our product portfolio spans organic solvents, polymer resins, surfactants, intermediates, and specialty additives — each formulated to meet the specific purity, performance, and regulatory requirements of the target industry.
             </p>
           </div>
 
@@ -114,8 +115,7 @@ export default function IndustriesPage() {
               Looking for a Specific Industry?
             </h2>
             <p className="text-body-lg text-navy-500 mb-8">
-              We develop custom formulations for specialized applications not listed here.
-              <span className="placeholder-badge ml-2">Demo</span>
+              We also develop custom formulations and specialty blends for niche applications not listed here. Contact our technical team to discuss your specific requirements.
             </p>
             <Link
               href="/contact"

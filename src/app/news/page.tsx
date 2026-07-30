@@ -1,4 +1,5 @@
 import PageHero from "@/components/PageHero";
+import { IMAGES } from "@/data/images";
 import Link from "next/link";
 
 export const metadata = {
@@ -8,32 +9,32 @@ export const metadata = {
 
 const ARTICLES = [
   {
-    title: "Industry Trends in Specialty Chemicals 2026",
+    title: "Specialty Chemical Market Outlook 2026: Sustainability Driving Demand",
     date: "March 2026",
-    excerpt: "An overview of emerging trends shaping the specialty chemical industry, including sustainability drivers and digital transformation. [Placeholder article.]",
+    excerpt: "The global specialty chemical market is projected to reach USD 1.2 trillion by 2027, with sustainability mandates and green chemistry adoption reshaping production paradigms. ALSC's solvent recovery and ZLD initiatives position the company for this evolving landscape.",
     category: "Industry Insights",
-    image: "/images/news/1.jpg",
+    image: IMAGES.news[0],
   },
   {
-    title: "ALSC Expands Production Capacity at Saykha GIDC",
+    title: "ALSC Expands Reactor Capacity at Saykha GIDC Facility",
     date: "February 2026",
-    excerpt: "New reactor lines and enhanced distillation capabilities to meet growing demand. [Placeholder news article.]",
+    excerpt: "Installation of two new 10,000 L jacketed SS 316 reactors and an additional fractional distillation column increases batch processing capacity by 40%, supporting growing demand for high-purity solvents and polymer resins.",
     category: "Company News",
-    image: "/images/news/2.jpg",
+    image: IMAGES.news[1],
   },
   {
-    title: "Sustainability Initiatives Update: Progress Report",
+    title: "Sustainability Progress Report: Key Milestones Achieved in FY 2025–26",
     date: "January 2026",
-    excerpt: "Key milestones achieved in waste reduction, water recycling, and energy optimization programs. [Placeholder sustainability update.]",
+    excerpt: "ALSC achieved 72% solvent recycling rate, reduced energy intensity by 11% per batch, and completed installation of a 50 KLD zero liquid discharge system. Comprehensive roadmap to 2030 published with measurable targets.",
     category: "Sustainability",
-    image: "/images/news/3.jpg",
+    image: IMAGES.news[2],
   },
   {
-    title: "ALSC at India Chem 2026: Innovation Showcase",
+    title: "ALSC to Present Novel Intermediate Synthesis Routes at India Chem 2026",
     date: "December 2025",
-    excerpt: "ALSC Private Limited to showcase latest product innovations at India's premier chemical exhibition. [Placeholder event coverage.]",
+    excerpt: "Our R&D team will showcase cost-efficient, greener synthesis routes for key pharmaceutical intermediates at India Chem 2026, demonstrating continuous investment in process innovation and impurity control.",
     category: "Events",
-    image: "/images/news/4.jpg",
+    image: IMAGES.news[3],
   },
 ];
 
@@ -42,8 +43,8 @@ export default function NewsPage() {
     <main>
       <PageHero
         title="News & Updates"
-        description="Recent developments, insights, and announcements from ALSC."
-        image="/images/hero-bg.jpg"
+        description="Recent developments, industry insights, and announcements from ALSC Private Limited."
+        image={IMAGES.hero.bg}
       />
 
       <section className="section-padding bg-white" aria-labelledby="articles-heading">

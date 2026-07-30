@@ -1,4 +1,5 @@
 import { SITE, BROCHURE_URL } from "@/data/site";
+import { IMAGES } from "@/data/images";
 import ContactForm from "@/components/ContactForm";
 import PageHero from "@/components/PageHero";
 
@@ -12,8 +13,8 @@ export default function ContactPage() {
     <main>
       <PageHero
         title="Contact Us"
-        description="We are here to help. Reach out for inquiries, quotes, or partnership opportunities."
-        image="/images/hero-bg.jpg"
+        description="Reach out for product inquiries, custom synthesis discussions, partnership opportunities, or technical support."
+        image={IMAGES.hero.about}
       />
 
       <section className="section-padding bg-white" aria-labelledby="form-heading">
@@ -73,9 +74,9 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Map placeholder */}
+              {/* Map */}
               <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
-                <img src="/images/location-map.jpg" alt="Location map" className="w-full h-full object-cover" loading="lazy" />
+                <img src={IMAGES.map} alt="Location map" className="w-full h-full object-cover" loading="lazy" />
               </div>
 
               {/* Brochure download */}

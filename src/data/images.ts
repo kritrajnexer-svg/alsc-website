@@ -1,0 +1,42 @@
+export const IMAGES = {
+  hero: {
+    bg: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920&q=80",
+    about: "https://images.unsplash.com/photo-1563770660941-10a75e2c1ad5?w=1200&q=80",
+    cta: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1920&q=80",
+  },
+  facility: "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=1200&q=80",
+  lab: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=1200&q=80",
+  sustainability: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1f?w=1200&q=80",
+  map: "https://images.unsplash.com/photo-1574663305702-5012bc4f7fbe?w=800&q=80",
+  products: [
+    "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+    "https://images.unsplash.com/photo-1563770660941-10a75e2c1ad5?w=800&q=80",
+    "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+    "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80",
+    "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=800&q=80",
+  ],
+  industries: {
+    pharma: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+    agro: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80",
+    textiles: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+    oil: "https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?w=800&q=80",
+    construction: "https://images.unsplash.com/photo-1541888946425-d81bb788871e?w=800&q=80",
+    paints: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80",
+  },
+  infrastructure: [
+    "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+    "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+    "https://images.unsplash.com/photo-1563770660941-10a75e2c1ad5?w=800&q=80",
+    "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=800&q=80",
+    "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80",
+  ],
+  news: [
+    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+    "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+    "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+    "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80",
+  ],
+  logo: "/images/alsc-logo.png",
+};

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { IMAGES } from "@/data/images";
 
 interface CTAProps {
   title: string;
@@ -21,8 +22,8 @@ export default function CTA({
     <section className="relative py-24 lg:py-32 bg-navy-900 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-br from-navy-900 via-navy-800 to-brand-teal/20" />
       <div
-        className="absolute inset-0 bg-[url('/images/hero-bg.jpg')] bg-cover bg-center opacity-5"
-        style={{ filter: "saturate(1.2)" }}
+        className="absolute inset-0 bg-cover bg-center opacity-5"
+        style={{ backgroundImage: `url(${IMAGES.hero.cta})`, filter: "saturate(1.2)" }}
       />
       <div className="absolute top-1/3 left-1/4 w-96 h-96 rounded-full bg-brand-teal/5 blur-[100px]" />
       <div className="relative container-wide text-center">

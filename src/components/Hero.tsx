@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { SITE } from "@/data/site";
+import { IMAGES } from "@/data/images";
 
 export default function Hero() {
   const [loaded, setLoaded] = useState(false);
@@ -17,8 +18,8 @@ export default function Hero() {
       {/* Video / image background */}
       <div className="absolute inset-0">
         <div
-          className="absolute inset-0 bg-[url('/images/hero-bg.jpg')] bg-cover bg-center bg-no-repeat scale-105"
-          style={{ filter: "saturate(1.1)" }}
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105"
+          style={{ backgroundImage: `url(${IMAGES.hero.bg})`, filter: "saturate(1.1)" }}
         />
         <div className="hero-overlay absolute inset-0" />
         {/* Ambient glow */}
@@ -32,7 +33,7 @@ export default function Hero() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/10 mb-8 backdrop-blur-sm">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-teal" />
             <span className="text-navy-200 text-xs font-medium tracking-wide">
-              {SITE.address} — Est. 2001
+              {SITE.address}
             </span>
           </div>
 

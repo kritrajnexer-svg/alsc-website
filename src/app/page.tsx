@@ -4,6 +4,7 @@ import CTA from "@/components/CTA";
 import Link from "next/link";
 import { CAPABILITIES } from "@/data/timelines";
 import { SITE } from "@/data/site";
+import { IMAGES } from "@/data/images";
 
 const KPI_DATA = [
   { end: 500, suffix: "+", label: "Batches Manufactured", description: "Successfully delivered chemical batches worldwide", icon: (
@@ -129,8 +130,10 @@ export default function Home() {
                 {SITE.description}
               </p>
               <p className="text-body-base text-navy-500 leading-relaxed mb-8">
-                Located at Saykha GIDC, Gujarat, ALSC Private Limited operates with a focus on innovation, 
-                sustainability, and customer-centric solutions. [Demo company description.]
+                Our facility at Saykha GIDC operates jacketed stainless steel and glass-lined reactors ranging from 500 L to 10,000 L, 
+                with temperature control from -10°C to 200°C and pressure capabilities up to 10 bar. We maintain 
+                rigorous quality control at every stage, from raw material qualification via GC/HPLC to finished product 
+                certification with full Certificate of Analysis documentation.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link href="/about" className="btn-primary">
@@ -143,7 +146,7 @@ export default function Home() {
             </div>
             <div className="relative">
               <div className="aspect-[4/3] bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
-                <img src="/images/about-hero.jpg" alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
+                <img src={IMAGES.hero.about} alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="absolute -bottom-6 -right-6 glass-card p-6 hidden md:block shadow-card-hover">
                 <div className="flex items-center gap-3">

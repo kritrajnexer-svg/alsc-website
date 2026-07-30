@@ -1,6 +1,5 @@
 import { PRODUCTS, PRODUCT_CATEGORIES } from "@/data/products";
 import Link from "next/link";
-import { SITE } from "@/data/site";
 
 export const metadata = {
   title: "Products | ALSC Private Limited",

@@ -1,6 +1,3 @@
-import { SITE } from "@/data/site";
-import Link from "next/link";
-
 export const metadata = {
   title: "Quality Assurance | ALSC Private Limited",
   description: "ALSC Private Limited maintains rigorous quality assurance processes to deliver consistent, high-quality specialty chemicals.",

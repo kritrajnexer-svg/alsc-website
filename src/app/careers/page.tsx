@@ -1,4 +1,3 @@
-import { SITE } from "@/data/site";
 import Link from "next/link";
 
 export const metadata = {

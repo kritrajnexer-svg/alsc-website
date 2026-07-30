@@ -1,6 +1,3 @@
-import { SITE } from "@/data/site";
-import Link from "next/link";
-
 export const metadata = {
   title: "News & Updates | ALSC Private Limited",
   description: "Stay updated with the latest news and announcements from ALSC Private Limited.",

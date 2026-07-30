@@ -1,6 +1,4 @@
-import { SITE } from "@/data/site";
 import CTA from "@/components/CTA";
-import Link from "next/link";
 
 export const metadata = {
   title: "Infrastructure | ALSC Private Limited",

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#243b53"/>
+  <text x="400" y="280" text-anchor="middle" font-family="Inter,sans-serif" font-size="48" font-weight="600" fill="#94a3b8" opacity="0.8">QC Lab</text>
+  <text x="400" y="340" text-anchor="middle" font-family="Inter,sans-serif" font-size="20" fill="#94a3b8" opacity="0.4">ALSC Private Limited</text>
+  <rect x="200" y="20" width="400" height="4" fill="#94a3b8" opacity="0.15" rx="2"/>
+</svg>

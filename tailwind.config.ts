@@ -68,9 +68,6 @@ const config: Config = {
         "glass-sm": "0 2px 16px rgba(0, 0, 0, 0.04)",
         "glass-lg": "0 16px 48px rgba(0, 0, 0, 0.12)",
       },
-      backdropBlur: {
-        xs: "2px",
-      },
       transitionDuration: {
         "400": "400ms",
         "600": "600ms",

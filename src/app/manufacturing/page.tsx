@@ -1,7 +1,6 @@
 import { MANUFACTURING_STEPS, CAPABILITIES } from "@/data/timelines";
 import CTA from "@/components/CTA";
 import Link from "next/link";
-import { SITE } from "@/data/site";
 
 export const metadata = {
   title: "Manufacturing | ALSC Private Limited",

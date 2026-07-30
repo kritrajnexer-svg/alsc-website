@@ -15,14 +15,15 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden bg-navy-900" aria-label="Hero">
       <div className="absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-navy-900 via-navy-800 to-brand-blue opacity-90" />
+        <div className="absolute inset-0 bg-gradient-to-br from-navy-900 via-navy-900 to-brand-teal/30 opacity-90" />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-900/80 via-transparent to-navy-900/80" />
         <div className="absolute inset-0 bg-[url('/images/hero-bg.jpg')] bg-cover bg-center bg-no-repeat opacity-30" />
       </div>
 
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute w-96 h-96 bg-brand-teal/10 rounded-full blur-3xl -top-48 -left-48 animate-float" />
-        <div className="absolute w-80 h-80 bg-brand-blue/10 rounded-full blur-3xl -bottom-40 -right-40 animate-float" style={{ animationDelay: "3s" }} />
+        <div className="absolute w-96 h-96 bg-brand-teal/20 rounded-full blur-3xl -top-48 -left-48 animate-float" />
+        <div className="absolute w-80 h-80 bg-brand-teal/10 rounded-full blur-3xl -bottom-40 -right-40 animate-float" style={{ animationDelay: "3s" }} />
+        <div className="absolute w-64 h-64 bg-brand-blue/10 rounded-full blur-3xl top-1/3 right-1/4 animate-float" style={{ animationDelay: "1.5s" }} />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-0 w-full">

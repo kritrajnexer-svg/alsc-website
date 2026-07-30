@@ -5,10 +5,23 @@ import { SITE } from "@/data/site";
 import Link from "next/link";
 
 const KPI_DATA = [
-  { end: 500, suffix: "+", label: "Batches Manufactured", description: "Successfully delivered chemical batches worldwide", icon: "🏭" },
-  { end: 25, suffix: "+", label: "Years of Experience", description: "Decades of specialty chemical manufacturing expertise", icon: "📋" },
-  { end: 50, suffix: "+", label: "Industrial Clients", description: "Trusted partnerships across diverse industries", icon: "🏢" },
-  { end: 15, suffix: "", label: "Product Lines", description: "Comprehensive range of specialty chemicals", icon: "🧪" },
+  { end: 500, suffix: "+", label: "Batches Manufactured", description: "Successfully delivered chemical batches worldwide", icon: "flask" },
+  { end: 25, suffix: "+", label: "Years of Experience", description: "Decades of specialty chemical manufacturing expertise", icon: "clock" },
+  { end: 50, suffix: "+", label: "Industrial Clients", description: "Trusted partnerships across diverse industries", icon: "building" },
+  { end: 15, suffix: "", label: "Product Lines", description: "Comprehensive range of specialty chemicals", icon: "beaker" },
+];
+
+const CLIENT_LOGOS = [
+  "PharmaCorp", "AgriChem", "TexPro", "CoatPlus", "OilField", "BuildWell",
+];
+
+const INDUSTRY_SOLUTIONS = [
+  { name: "Pharmaceuticals", description: "High-purity intermediates and active ingredients for drug manufacturing.", icon: "pill" },
+  { name: "Agrochemicals", description: "Specialty formulations for crop protection and yield enhancement.", icon: "leaf" },
+  { name: "Textiles", description: "Processing chemicals and finishing agents for textile manufacturing.", icon: "fabric" },
+  { name: "Coatings & Paints", description: "Resins, pigments, and additives for industrial coatings.", icon: "paint" },
+  { name: "Oil & Gas", description: "Drilling fluids, corrosion inhibitors, and refinery chemicals.", icon: "oil" },
+  { name: "Construction", description: "Chemical admixtures and sealants for construction applications.", icon: "building" },
 ];
 
 export default function Home() {
@@ -16,6 +29,26 @@ export default function Home() {
     <main>
       <Hero />
 
+      {/* Client Logos */}
+      <section className="section-padding bg-navy-50" aria-label="Trusted by industry leaders">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p className="text-center text-navy-500 text-sm font-medium uppercase tracking-widest mb-8">
+            Trusted by Industry Leaders
+          </p>
+          <div className="flex flex-wrap justify-center gap-x-12 gap-y-6">
+            {CLIENT_LOGOS.map((name) => (
+              <div
+                key={name}
+                className="h-10 px-6 bg-white rounded-lg flex items-center justify-center text-navy-400 text-sm font-display font-semibold tracking-wide"
+              >
+                {name}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* KPIs */}
       <section className="section-padding bg-white" aria-labelledby="kpi-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -34,6 +67,37 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Solutions by Industry */}
+      <section className="section-padding bg-navy-50" aria-labelledby="solutions-heading">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 id="solutions-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4 text-balance">
+              Solutions by Industry
+            </h2>
+            <p className="text-navy-600 text-lg max-w-2xl mx-auto text-pretty">
+              Tailored chemical solutions for diverse industrial applications.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {INDUSTRY_SOLUTIONS.map((item) => (
+              <Link
+                key={item.name}
+                href="/industries"
+                className="group glass-card p-6 hover:shadow-glass-lg transition-all duration-300 hover:-translate-y-1"
+              >
+                <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal group-hover:bg-brand-teal group-hover:text-white transition-colors duration-300">
+                  <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <h3 className="font-display font-semibold text-navy-900 mb-2 group-hover:text-brand-teal transition-colors">{item.name}</h3>
+                <p className="text-navy-600 text-sm leading-relaxed">{item.description}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CTA
         title="Partner with ALSC for Your Chemical Needs"
         description="From custom synthesis to large-scale production, we deliver quality, reliability, and technical excellence."
@@ -43,7 +107,7 @@ export default function Home() {
         secondaryHref="/products"
       />
 
-      <section className="section-padding bg-navy-50" aria-labelledby="intro-heading">
+      <section className="section-padding bg-white" aria-labelledby="intro-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -68,7 +132,7 @@ export default function Home() {
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-video bg-navy-200 rounded-2xl overflow-hidden shadow-lg">
+              <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-lg">
                 <img src="/images/about-hero.jpg" alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="absolute -bottom-6 -right-6 glass-card p-6 hidden md:block">

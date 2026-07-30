@@ -75,6 +75,16 @@ export default function Navbar() {
             >
               {SITE.phone}
             </a>
+            <a
+              href="/contact"
+              className={`inline-flex items-center px-5 py-2.5 text-sm font-semibold rounded-full transition-all duration-300 shadow-md ${
+                scrolled
+                  ? "bg-brand-teal text-white hover:bg-teal-600"
+                  : "bg-brand-teal text-white hover:bg-teal-600"
+              }`}
+            >
+              Get a Quote
+            </a>
           </div>
 
           <button

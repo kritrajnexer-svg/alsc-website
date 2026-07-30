@@ -1,4 +1,5 @@
 import CTA from "@/components/CTA";
+import PageHero from "@/components/PageHero";
 import { SITE } from "@/data/site";
 import Link from "next/link";
 
@@ -10,18 +11,11 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main>
-      <section className="relative h-[60vh] min-h-[400px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            About ALSC
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            A leading specialty chemical manufacturer based in Saykha GIDC, Gujarat, 
-            delivering quality solutions to industries worldwide.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="About ALSC"
+        description="A leading specialty chemical manufacturer based in Saykha GIDC, Gujarat, delivering quality solutions to industries worldwide."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="mission-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -35,7 +29,7 @@ export default function AboutPage() {
                 while maintaining the highest standards of safety, sustainability, 
                 and corporate responsibility.
               </p>
-              <p className="text-navy-500 leading-relaxed">
+              <p className="text-navy-600 leading-relaxed">
                 At ALSC Private Limited, we believe that chemistry is the foundation 
                 of progress. Our commitment to innovation, precision, and reliability 
                 drives everything we do — from raw material sourcing to final product delivery.
@@ -46,21 +40,21 @@ export default function AboutPage() {
                 <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">🎯</div>
                 <div>
                   <h3 className="font-display font-semibold text-navy-900 mb-1">Quality First</h3>
-                  <p className="text-navy-500 text-sm">Every batch meets rigorous quality standards and specifications.</p>
+                  <p className="text-navy-600 text-sm">Every batch meets rigorous quality standards and specifications.</p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">🔬</div>
                 <div>
                   <h3 className="font-display font-semibold text-navy-900 mb-1">Innovation Driven</h3>
-                  <p className="text-navy-500 text-sm">Continuous R&D investment to develop advanced chemical solutions.</p>
+                  <p className="text-navy-600 text-sm">Continuous R&D investment to develop advanced chemical solutions.</p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0 text-xl">🤝</div>
                 <div>
                   <h3 className="font-display font-semibold text-navy-900 mb-1">Customer-Centric</h3>
-                  <p className="text-navy-500 text-sm">Building lasting partnerships through technical support and reliability.</p>
+                  <p className="text-navy-600 text-sm">Building lasting partnerships through technical support and reliability.</p>
                 </div>
               </div>
             </div>
@@ -74,7 +68,7 @@ export default function AboutPage() {
             <h2 id="why-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4">
               Why Choose ALSC?
             </h2>
-            <p className="text-navy-500 text-lg max-w-2xl mx-auto">
+            <p className="text-navy-600 text-lg max-w-2xl mx-auto">
               [Placeholders: Add key differentiators such as years of experience, manufacturing capacity, certifications, etc.]
             </p>
           </div>
@@ -89,7 +83,7 @@ export default function AboutPage() {
             ].map((item, i) => (
               <div key={i} className="glass-card p-6 hover:shadow-glass-lg transition-shadow duration-300">
                 <h3 className="font-display font-semibold text-navy-900 mb-2">{item.title}</h3>
-                <p className="text-navy-500 text-sm">{item.desc}</p>
+                <p className="text-navy-600 text-sm">{item.desc}</p>
               </div>
             ))}
           </div>

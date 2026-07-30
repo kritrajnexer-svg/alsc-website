@@ -1,5 +1,6 @@
 import { MANUFACTURING_STEPS, CAPABILITIES } from "@/data/timelines";
 import CTA from "@/components/CTA";
+import PageHero from "@/components/PageHero";
 import Link from "next/link";
 
 export const metadata = {
@@ -10,18 +11,11 @@ export const metadata = {
 export default function ManufacturingPage() {
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            Manufacturing Excellence
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            Our state-of-the-art manufacturing processes ensure consistency, 
-            quality, and safety at every stage of production.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Manufacturing Excellence"
+        description="Our state-of-the-art manufacturing processes ensure consistency, quality, and safety at every stage of production."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="process-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -29,7 +23,7 @@ export default function ManufacturingPage() {
             <h2 id="process-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4">
               Production Process
             </h2>
-            <p className="text-navy-500 text-lg max-w-2xl mx-auto">
+            <p className="text-navy-600 text-lg max-w-2xl mx-auto">
               A systematic approach from raw material to delivery.
             </p>
           </div>
@@ -44,7 +38,7 @@ export default function ManufacturingPage() {
                       {step.step}
                     </div>
                     <h3 className="font-display font-semibold text-navy-900 mb-2">{step.title}</h3>
-                    <p className="text-navy-500 text-sm mb-3">{step.description}</p>
+                    <p className="text-navy-600 text-sm mb-3">{step.description}</p>
                     <span className="inline-block text-xs font-semibold text-brand-teal bg-brand-teal/10 px-3 py-1 rounded-full">
                       {step.duration}
                     </span>
@@ -75,7 +69,7 @@ export default function ManufacturingPage() {
                   {cap.icon === "regulatory" && "📋"}
                 </div>
                 <h3 className="font-display font-semibold text-navy-900 mb-2">{cap.title}</h3>
-                <p className="text-navy-500 text-sm">{cap.description}</p>
+                <p className="text-navy-600 text-sm">{cap.description}</p>
               </div>
             ))}
           </div>
@@ -89,7 +83,7 @@ export default function ManufacturingPage() {
               <h2 id="facility-heading" className="font-display font-bold text-3xl text-navy-900 mb-6">
                 Modern Facility at Saykha GIDC
               </h2>
-              <p className="text-navy-500 leading-relaxed mb-6">
+              <p className="text-navy-600 leading-relaxed mb-6">
                 Our manufacturing facility is located at Saykha GIDC, Gujarat, 
                 equipped with precision reactors, distillation units, quality control laboratories, 
                 and automated packaging lines. [Placeholder: Add specific details about facility size, 

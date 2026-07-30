@@ -1,4 +1,5 @@
 import { INDUSTRIES } from "@/data/industries";
+import PageHero from "@/components/PageHero";
 import Link from "next/link";
 
 export const metadata = {
@@ -18,17 +19,11 @@ const iconMap: Record<string, string> = {
 export default function IndustriesPage() {
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            Industries We Serve
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            Delivering specialty chemical solutions across a wide range of sectors.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Industries We Serve"
+        description="Delivering specialty chemical solutions across a wide range of sectors."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="grid-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -52,7 +47,7 @@ export default function IndustriesPage() {
                   </div>
                 </div>
                 <div className="p-6">
-                  <p className="text-navy-500 text-sm mb-4">{industry.description}</p>
+                  <p className="text-navy-600 text-sm mb-4">{industry.description}</p>
                   <ul className="space-y-2">
                     {industry.solutions.map((solution, i) => (
                       <li key={i} className="flex items-center gap-2 text-sm text-navy-600">
@@ -73,7 +68,7 @@ export default function IndustriesPage() {
           <h2 id="not-found-heading" className="font-display font-bold text-3xl text-navy-900 mb-4">
             Looking for a Specific Industry?
           </h2>
-          <p className="text-navy-500 text-lg mb-8 max-w-xl mx-auto">
+          <p className="text-navy-600 text-lg mb-8 max-w-xl mx-auto">
             [Placeholder: Add mention of additional industries or custom formulations.]
           </p>
           <Link

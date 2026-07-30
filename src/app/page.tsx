@@ -19,10 +19,10 @@ export default function Home() {
       <section className="section-padding bg-white" aria-labelledby="kpi-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 id="kpi-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4">
+            <h2 id="kpi-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4 text-balance">
               ALSC at a Glance
             </h2>
-            <p className="text-navy-500 text-lg max-w-2xl mx-auto">
+            <p className="text-navy-600 text-lg max-w-2xl mx-auto text-pretty">
               Key metrics reflecting our commitment to quality, capacity, and customer satisfaction.
             </p>
           </div>
@@ -47,13 +47,13 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 id="intro-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-6">
+              <h2 id="intro-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-6 text-balance">
                 Who We Are
               </h2>
               <p className="text-navy-600 text-lg leading-relaxed mb-6">
                 {SITE.description}
               </p>
-              <p className="text-navy-500 leading-relaxed mb-8">
+              <p className="text-navy-600 leading-relaxed mb-8">
                 Located at Saykha GIDC, Gujarat, ALSC Private Limited operates with a focus on innovation, 
                 sustainability, and customer-centric solutions. Our state-of-the-art facility is equipped to 
                 handle diverse chemical manufacturing requirements with precision and care.

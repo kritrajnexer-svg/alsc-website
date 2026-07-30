@@ -1,4 +1,5 @@
 import CTA from "@/components/CTA";
+import PageHero from "@/components/PageHero";
 
 export const metadata = {
   title: "Infrastructure | ALSC Private Limited",
@@ -8,17 +9,11 @@ export const metadata = {
 export default function InfrastructurePage() {
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            Our Infrastructure
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            Modern facilities designed for precision, safety, and efficiency.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Our Infrastructure"
+        description="Modern facilities designed for precision, safety, and efficiency."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="gallery-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -26,7 +21,7 @@ export default function InfrastructurePage() {
             <h2 id="gallery-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4">
               Facility Gallery
             </h2>
-            <p className="text-navy-500 text-lg max-w-2xl mx-auto">
+            <p className="text-navy-600 text-lg max-w-2xl mx-auto">
               [Placeholder: Images of the manufacturing plant, warehouses, and laboratory facilities.]
             </p>
           </div>
@@ -62,7 +57,7 @@ export default function InfrastructurePage() {
               <div key={i} className="glass-card p-8 text-center hover:shadow-glass-lg transition-shadow">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="font-display font-semibold text-navy-900 mb-2">{item.title}</h3>
-                <p className="text-navy-500 text-sm">{item.desc}</p>
+                <p className="text-navy-600 text-sm">{item.desc}</p>
               </div>
             ))}
           </div>

@@ -17,7 +17,7 @@ export default function KPICard({ end, suffix = "", prefix = "", label, descript
         {prefix}<span data-target={end} />{suffix}
       </div>
       <h3 className="font-display font-semibold text-lg text-navy-900 mb-2">{label}</h3>
-      <p className="text-navy-500 text-sm leading-relaxed">{description}</p>
+      <p className="text-navy-600 text-sm leading-relaxed">{description}</p>
     </div>
   );
 }

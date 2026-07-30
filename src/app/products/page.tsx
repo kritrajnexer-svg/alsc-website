@@ -1,4 +1,5 @@
 import { PRODUCTS, PRODUCT_CATEGORIES } from "@/data/products";
+import PageHero from "@/components/PageHero";
 import Link from "next/link";
 
 export const metadata = {
@@ -9,17 +10,11 @@ export const metadata = {
 export default function ProductsPage() {
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            Our Products
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            A comprehensive range of specialty chemicals for diverse industrial applications.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Our Products"
+        description="A comprehensive range of specialty chemicals for diverse industrial applications."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="catalog-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -56,7 +51,7 @@ export default function ProductsPage() {
                   <h3 className="font-display font-bold text-xl text-navy-900 mt-1 mb-3">
                     {product.name}
                   </h3>
-                  <p className="text-navy-500 text-sm mb-4">{product.description}</p>
+                  <p className="text-navy-600 text-sm mb-4">{product.description}</p>
                   <div className="mb-4">
                     <h4 className="text-xs font-semibold text-navy-400 uppercase mb-2">Applications</h4>
                     <div className="flex flex-wrap gap-2">
@@ -85,7 +80,7 @@ export default function ProductsPage() {
           <h2 id="custom-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4">
             Need a Custom Solution?
           </h2>
-          <p className="text-navy-500 text-lg mb-8 max-w-2xl mx-auto">
+          <p className="text-navy-600 text-lg mb-8 max-w-2xl mx-auto">
             [Placeholder: Add information about custom synthesis or contract manufacturing services.]
           </p>
           <Link

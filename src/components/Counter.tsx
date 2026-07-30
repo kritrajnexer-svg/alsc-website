@@ -66,7 +66,7 @@ export default function Counter({
         {count.toLocaleString()}
         {suffix}
       </div>
-      <p className="text-navy-500 mt-2 text-sm font-medium">{label}</p>
+      <p className="text-navy-600 mt-2 text-sm font-medium">{label}</p>
     </div>
   );
 }

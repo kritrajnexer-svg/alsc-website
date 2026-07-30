@@ -1,5 +1,6 @@
 import { SITE } from "@/data/site";
 import ContactForm from "@/components/ContactForm";
+import PageHero from "@/components/PageHero";
 
 export const metadata = {
   title: "Contact Us | ALSC Private Limited",
@@ -9,17 +10,11 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            Contact Us
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            We are here to help. Reach out for inquiries, quotes, or partnership opportunities.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Contact Us"
+        description="We are here to help. Reach out for inquiries, quotes, or partnership opportunities."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="form-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -39,7 +34,7 @@ export default function ContactPage() {
                     <span className="text-xl flex-shrink-0" aria-hidden="true">📍</span>
                     <div>
                       <p className="text-sm font-medium text-navy-900">Address</p>
-                      <p className="text-sm text-navy-500">{SITE.address}</p>
+                      <p className="text-sm text-navy-600">{SITE.address}</p>
                     </div>
                   </div>
                   <div className="flex gap-3">
@@ -69,7 +64,7 @@ export default function ContactPage() {
 
               <div className="glass-card p-6 text-center">
                 <h3 className="font-display font-semibold text-navy-900 mb-2">Download Brochure</h3>
-                <p className="text-navy-500 text-sm mb-4">
+                <p className="text-navy-600 text-sm mb-4">
                   [Placeholder: Add description of brochure content.]
                 </p>
                 <a

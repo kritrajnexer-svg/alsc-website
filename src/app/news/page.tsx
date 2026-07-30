@@ -1,3 +1,5 @@
+import PageHero from "@/components/PageHero";
+
 export const metadata = {
   title: "News & Updates | ALSC Private Limited",
   description: "Stay updated with the latest news and announcements from ALSC Private Limited.",
@@ -27,17 +29,11 @@ export default function NewsPage() {
 
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            News & Updates
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            Recent developments and announcements from ALSC.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="News & Updates"
+        description="Recent developments and announcements from ALSC."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="articles-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -59,7 +55,7 @@ export default function NewsPage() {
                   <h3 className="font-display font-semibold text-lg text-navy-900 mt-2 mb-3 group-hover:text-brand-teal transition-colors">
                     {article.title}
                   </h3>
-                  <p className="text-navy-500 text-sm mb-4">{article.excerpt}</p>
+                  <p className="text-navy-600 text-sm mb-4">{article.excerpt}</p>
                   <span className="text-xs text-navy-400">{article.date}</span>
                 </div>
               </article>

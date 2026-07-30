@@ -1,3 +1,5 @@
+import PageHero from "@/components/PageHero";
+
 export const metadata = {
   title: "Quality Assurance | ALSC Private Limited",
   description: "ALSC Private Limited maintains rigorous quality assurance processes to deliver consistent, high-quality specialty chemicals.",
@@ -6,17 +8,11 @@ export const metadata = {
 export default function QualityPage() {
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            Quality Assurance
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            Rigorous processes ensuring every product meets the highest standards.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Quality Assurance"
+        description="Rigorous processes ensuring every product meets the highest standards."
+        image="/images/hero-bg.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="commitment-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -25,7 +21,7 @@ export default function QualityPage() {
               <h2 id="commitment-heading" className="font-display font-bold text-3xl text-navy-900 mb-6">
                 Our Quality Commitment
               </h2>
-              <p className="text-navy-500 text-lg leading-relaxed mb-6">
+              <p className="text-navy-600 text-lg leading-relaxed mb-6">
                 Quality is embedded in every stage of our operations — from raw material inspection 
                 to final product release. [Placeholder: Add specific details about QC processes, 
                 testing protocols, or certifications.]
@@ -59,7 +55,7 @@ export default function QualityPage() {
               <div key={i} className="glass-card p-8 text-center">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="font-display font-semibold text-navy-900 mb-2">{item.title}</h3>
-                <p className="text-navy-500 text-sm">{item.desc}</p>
+                <p className="text-navy-600 text-sm">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -68,7 +64,7 @@ export default function QualityPage() {
             <h3 className="font-display font-bold text-2xl text-navy-900 mb-4">
               Certificates & Documentation
             </h3>
-            <p className="text-navy-500 mb-6">
+            <p className="text-navy-600 mb-6">
               [Placeholder: Mention available certificates such as COA, MSDS, GHS compliance.]
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

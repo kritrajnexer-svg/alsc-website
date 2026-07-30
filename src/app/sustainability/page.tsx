@@ -1,4 +1,5 @@
 import CTA from "@/components/CTA";
+import PageHero from "@/components/PageHero";
 import Link from "next/link";
 
 export const metadata = {
@@ -9,17 +10,11 @@ export const metadata = {
 export default function SustainabilityPage() {
   return (
     <main>
-      <section className="relative h-[50vh] min-h-[350px] flex items-center bg-navy-900">
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/90 to-navy-900/40" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4">
-            Sustainability
-          </h1>
-          <p className="text-navy-200 text-lg max-w-2xl">
-            Our commitment to responsible chemical manufacturing.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Sustainability"
+        description="Our commitment to responsible chemical manufacturing."
+        image="/images/sustainability.jpg"
+      />
 
       <section className="section-padding bg-white" aria-labelledby="principles-heading">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -28,7 +23,7 @@ export default function SustainabilityPage() {
               <h2 id="principles-heading" className="font-display font-bold text-3xl text-navy-900 mb-6">
                 Our Approach
               </h2>
-              <p className="text-navy-500 text-lg leading-relaxed mb-6">
+              <p className="text-navy-600 text-lg leading-relaxed mb-6">
                 Sustainability is at the core of our operations. We continuously work to 
                 minimize environmental impact while delivering high-quality chemical products.
               </p>
@@ -41,7 +36,7 @@ export default function SustainabilityPage() {
                 ].map((item, i) => (
                   <div key={i} className="p-5 bg-navy-50 rounded-xl">
                     <h3 className="font-display font-semibold text-navy-900 mb-1">{item.title}</h3>
-                    <p className="text-navy-500 text-sm">{item.desc}</p>
+                    <p className="text-navy-600 text-sm">{item.desc}</p>
                   </div>
                 ))}
               </div>

@@ -1,27 +1,26 @@
 import type { Metadata, Viewport } from "next";
-import { Open_Sans, Poppins } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SITE } from "@/data/site";
 
-const openSans = Open_Sans({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-open-sans",
+  variable: "--font-inter",
   display: "swap",
 });
 
-const poppins = Poppins({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-poppins",
+  variable: "--font-jakarta",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.alsc.com"),
   title: {
-    default: "ALSC Private Limited | Precision Specialty Chemicals",
+    default: "ALSC Private Limited | Precision Specialty Chemical Manufacturing",
     template: "%s | ALSC Private Limited",
   },
   description: SITE.tagline,
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
     "agrochemicals",
   ],
   openGraph: {
-    title: "ALSC Private Limited | Precision Specialty Chemicals",
+    title: "ALSC Private Limited | Precision Specialty Chemical Manufacturing",
     description: SITE.tagline,
     type: "website",
     url: "https://www.alsc.com",
@@ -59,8 +58,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${openSans.variable} ${poppins.variable} h-full antialiased`}>
-      <body className="min-h-screen flex flex-col font-sans">
+    <html lang="en" className={`${inter.variable} ${jakarta.variable} h-full`}>
+      <body className="min-h-screen flex flex-col font-sans text-body-base text-navy-800 antialiased">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

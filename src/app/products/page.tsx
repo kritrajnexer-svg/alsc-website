@@ -3,7 +3,7 @@ import PageHero from "@/components/PageHero";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Products | ALSC Private Limited",
+  title: "Products",
   description: "Explore ALSC's range of specialty chemicals including organic solvents, polymer resins, surfactants, and more.",
 };
 
@@ -17,12 +17,22 @@ export default function ProductsPage() {
       />
 
       <section className="section-padding bg-white" aria-labelledby="catalog-heading">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="container-wide">
+          <div className="text-center mb-10">
+            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Product Catalog</span>
+            <h2 id="catalog-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              Browse Our Range
+            </h2>
+            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              High-quality specialty chemicals for pharmaceutical, agrochemical, industrial, and coating applications.
+            </p>
+          </div>
+
           <div className="flex flex-wrap gap-3 mb-10 justify-center" role="list" aria-label="Product categories">
             {PRODUCT_CATEGORIES.map((cat) => (
               <button
                 key={cat}
-                className="px-5 py-2 rounded-full text-sm font-medium bg-navy-50 text-navy-700 hover:bg-brand-teal hover:text-white transition-colors duration-300"
+                className="px-5 py-2 rounded-full text-body-sm font-medium bg-navy-50 text-navy-700 hover:bg-brand-teal hover:text-white transition-colors duration-300"
               >
                 {cat}
               </button>
@@ -33,41 +43,49 @@ export default function ProductsPage() {
             {PRODUCTS.map((product) => (
               <div
                 key={product.id}
-                className="group glass-card overflow-hidden hover:shadow-glass-lg transition-shadow duration-300"
+                className="group glass-card overflow-hidden hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5"
                 role="listitem"
               >
-                <div className="aspect-video bg-navy-100 overflow-hidden">
+                <div className="aspect-video bg-navy-100 overflow-hidden relative">
                   <img
                     src={product.image}
                     alt={product.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
-                </div>
-                <div className="p-6">
-                  <span className="text-xs font-semibold text-brand-teal uppercase tracking-wider">
+                  <span className="absolute top-3 left-3 text-body-xs font-semibold text-white bg-brand-teal/90 px-3 py-1 rounded-full backdrop-blur-sm">
                     {product.category}
                   </span>
-                  <h3 className="font-display font-bold text-xl text-navy-900 mt-1 mb-3">
+                </div>
+                <div className="p-6">
+                  <h3 className="font-display font-semibold text-display-sm text-navy-900 mt-1 mb-3">
                     {product.name}
                   </h3>
-                  <p className="text-navy-600 text-sm mb-4">{product.description}</p>
+                  <p className="text-body-sm text-navy-500 mb-4">{product.description}</p>
+                  {product.purity && (
+                    <p className="text-body-xs text-navy-400 mb-3">
+                      Purity: <span className="font-semibold text-navy-600">{product.purity}</span>
+                    </p>
+                  )}
                   <div className="mb-4">
-                    <h4 className="text-xs font-semibold text-navy-400 uppercase mb-2">Applications</h4>
-                    <div className="flex flex-wrap gap-2">
+                    <span className="text-body-xs font-semibold text-navy-400 uppercase tracking-wider">Applications</span>
+                    <div className="flex flex-wrap gap-2 mt-2">
                       {product.applications.map((app) => (
-                        <span key={app} className="text-xs bg-navy-50 text-navy-600 px-2 py-1 rounded">
+                        <span key={app} className="text-body-xs bg-navy-50 text-navy-600 px-2.5 py-1 rounded-md">
                           {app}
                         </span>
                       ))}
                     </div>
                   </div>
-                  <a
+                  <Link
                     href={`/contact?product=${product.id}`}
-                    className="inline-flex items-center text-brand-blue text-sm font-semibold group-hover:text-brand-teal transition-colors"
+                    className="inline-flex items-center gap-1.5 text-body-sm font-semibold text-brand-teal hover:text-teal-600 transition-colors"
                   >
-                    Request Details →
-                  </a>
+                    Request Details
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
+                  </Link>
                 </div>
               </div>
             ))}
@@ -76,19 +94,30 @@ export default function ProductsPage() {
       </section>
 
       <section className="section-padding bg-navy-50" aria-labelledby="custom-heading">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 id="custom-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4">
-            Need a Custom Solution?
-          </h2>
-          <p className="text-navy-600 text-lg mb-8 max-w-2xl mx-auto">
-            [Placeholder: Add information about custom synthesis or contract manufacturing services.]
-          </p>
-          <Link
-            href="/contact"
-            className="inline-flex items-center px-8 py-4 bg-brand-blue text-white rounded-full font-semibold hover:bg-navy-800 transition-all duration-300"
-          >
-            Request a Custom Quote
-          </Link>
+        <div className="container-wide text-center">
+          <div className="max-w-2xl mx-auto">
+            <div className="w-16 h-16 bg-brand-teal/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
+              <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M11.42 15.17l-4.59 4.59M12 3v3m0 0l-3-3m3 3l3-3M5.25 21h13.5A2.25 2.25 0 0021 18.75V5.25A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25v13.5A2.25 2.25 0 005.25 21z" />
+              </svg>
+            </div>
+            <h2 id="custom-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              Need a Custom Solution?
+            </h2>
+            <p className="text-body-lg text-navy-500 mb-8">
+              We offer custom synthesis and contract manufacturing services tailored to your specific requirements.
+              <span className="placeholder-badge ml-2">Demo</span>
+            </p>
+            <Link
+              href="/contact"
+              className="btn-primary shadow-lg shadow-brand-teal/20 hover:shadow-xl hover:shadow-brand-teal/25"
+            >
+              Request a Custom Quote
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </Link>
+          </div>
         </div>
       </section>
     </main>

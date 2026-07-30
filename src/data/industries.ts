@@ -1,95 +1,59 @@
-export const INDUSTRIES = [
+export interface Industry {
+  id: string;
+  name: string;
+  description: string;
+  solutions: string[];
+  image: string;
+  icon: string;
+}
+
+export const INDUSTRIES: Industry[] = [
   {
-    id: "pharmaceuticals",
+    id: "pharma",
     name: "Pharmaceuticals",
-    icon: "pill",
-    description:
-      "High-purity specialty chemicals for API manufacturing, formulation, and pharmaceutical processing.",
-    solutions: [
-      "API Synthesis Solvents",
-      "Excipient-grade Chemicals",
-      "Purification Reagents",
-      "Cleaning Validation Chemicals",
-    ],
+    description: "High-purity intermediates, solvents, and active ingredients for drug manufacturing and research applications. [Demo content.]",
+    solutions: ["API Intermediates", "High-Purity Solvents", "Excipients", "Custom Synthesis"],
     image: "/images/industries/pharma.jpg",
+    icon: "pharma",
   },
   {
     id: "agrochemicals",
     name: "Agrochemicals",
-    icon: "leaf",
-    description:
-      "Specialty intermediates and process chemicals for herbicide, insecticide, and fungicide production.",
-    solutions: [
-      "Synthesis Intermediates",
-      "Formulation Aids",
-      "Stabilizers & Antioxidants",
-      "Adjuvants",
-    ],
+    description: "Specialty formulations and intermediates for crop protection, fertilizers, and yield enhancement solutions. [Demo content.]",
+    solutions: ["Crop Protection", "Fertilizer Additives", "Growth Regulators", "Wetting Agents"],
     image: "/images/industries/agro.jpg",
+    icon: "agro",
   },
   {
     id: "textiles",
-    name: "Textiles",
-    icon: "fabric",
-    description:
-      "Chemicals for textile processing including dyeing, finishing, and treatment for textile manufacturers.",
-    solutions: [
-      "Dyeing Auxiliaries",
-      "Finishing Agents",
-      "Scouring Agents",
-      "Moisture Regulators",
-    ],
-    image: "/images/industries/textile.jpg",
-  },
-  {
-    id: "coatings",
-    name: "Coatings & Paints",
-    icon: "paint",
-    description:
-      "Specialty resins, additives, and curing agents for architectural and industrial coatings.",
-    solutions: [
-      "Resin Systems",
-      "Curing Agents",
-      "Additives & Modifiers",
-      "Pigment Dispersants",
-    ],
-    image: "/images/industries/coatings.jpg",
-  },
-  {
-    id: "construction",
-    name: "Construction",
-    icon: "building",
-    description:
-      "Chemical solutions for construction materials including concrete admixtures, sealants, and adhesives.",
-    solutions: [
-      "Concrete Admixtures",
-      "Tile Adhesives",
-      "Sealant Systems",
-      "Waterproofing Compounds",
-    ],
-    image: "/images/industries/construction.jpg",
+    name: "Textiles & Coatings",
+    description: "Processing chemicals, finishing agents, resins, and additives for textile manufacturing and industrial coatings. [Demo content.]",
+    solutions: ["Dyeing Assistants", "Finishing Agents", "Coating Resins", "Pigment Dispersions"],
+    image: "/images/industries/textiles.jpg",
+    icon: "textiles",
   },
   {
     id: "oil-gas",
     name: "Oil & Gas",
+    description: "Specialty chemicals for drilling, production, refining, and pipeline operations. [Demo content.]",
+    solutions: ["Drilling Fluids", "Corrosion Inhibitors", "Demulsifiers", "Refinery Chemicals"],
+    image: "/images/industries/oil.jpg",
     icon: "oil",
-    description:
-      "Specialty chemicals for upstream, midstream, and downstream oil and gas operations.",
-    solutions: [
-      "Drilling Fluids",
-      "Completion Chemicals",
-      "Corrosion Inhibitors",
-      "Scale Inhibitors",
-    ],
-    image: "/images/industries/oilgas.jpg",
   },
-] as const;
-
-export const INDUSTRY_ICONS = {
-  pill: "💊",
-  leaf: "🌿",
-  fabric: "🏭",
-  paint: "🎨",
-  building: "🏗️",
-  oil: "⛽",
-} as const;
+  {
+    id: "construction",
+    name: "Construction",
+    description: "Chemical admixtures, sealants, and protective coatings for construction and infrastructure projects. [Demo content.]",
+    solutions: ["Concrete Admixtures", "Waterproofing", "Protective Coatings", "Sealants"],
+    image: "/images/industries/construction.jpg",
+    icon: "construction",
+  },
+  {
+    id: "paints",
+    name: "Paints & Inks",
+    description: "Resins, pigments, solvents, and specialty additives for paints, inks, and printing applications. [Demo content.]",
+    solutions: ["Binder Resins", "Pigment Pastes", "Solvent Blends", "Rheology Modifiers"],
+    image: "/images/industries/paints.jpg",
+    icon: "paints",
+  },
+];

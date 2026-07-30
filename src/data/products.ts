@@ -1,101 +1,74 @@
-export const PRODUCTS = [
-  {
-    id: "specialty-solvents",
-    name: "Specialty Solvents",
-    category: "Organic Solvents",
-    description:
-      "High-purity industrial solvents for pharmaceutical extraction, coating formulations, and chemical synthesis processes.",
-    applications: ["Pharmaceutical Extraction", "Coating Formulations", "Chemical Synthesis"],
-    specs: {
-      purity: "99.5%+",
-      appearance: "Clear, colorless liquid",
-      packaging: "200L HDPE Drum / IBC",
-    },
-    image: "/images/products/solvents.jpg",
-    featured: true,
-  },
-  {
-    id: "adhesive-polymers",
-    name: "Adhesive Polymers",
-    category: "Polymer Resins",
-    description:
-      "Engineered polymer resins for high-bond adhesive applications in packaging, automotive, and construction industries.",
-    applications: ["Packaging Adhesives", "Automotive Bonding", "Construction Sealants"],
-    specs: {
-      viscosity: "2000-5000 cP",
-      solidContent: "65-75%",
-      packaging: "25 kg Bag / 1000 kg Super Sack",
-    },
-    image: "/images/products/polymers.jpg",
-    featured: true,
-  },
-  {
-    id: "industrial-surfactants",
-    name: "Industrial Surfactants",
-    category: "Surfactants & Emulsifiers",
-    description:
-      "Specialized nonionic and anionic surfactants for emulsion polymerization, textile processing, and metalworking fluids.",
-    applications: ["Emulsion Polymerization", "Textile Processing", "Metalworking Fluids"],
-    specs: {
-      hlb: "8-16",
-      active: "95% min",
-      packaging: "200L Drum / Flexi Tank",
-    },
-    image: "/images/products/surfactants.jpg",
-    featured: true,
-  },
-  {
-    id: "corrosion-inhibitors",
-    name: "Corrosion Inhibitors",
-    category: "Chemical Additives",
-    description:
-      "Advanced corrosion inhibitors for protecting industrial equipment and pipelines in harsh chemical environments.",
-    applications: ["Pipeline Protection", "Cooling Systems", "Boiler Treatment"],
-    specs: {
-      type: "Film-forming amine",
-      dosage: "50-200 ppm",
-      packaging: "25 kg Drum / Tote",
-    },
-    image: "/images/products/inhibitors.jpg",
-    featured: false,
-  },
-  {
-    id: "water-treatment-chem",
-    name: "Water Treatment Chemicals",
-    category: "Treatment Solutions",
-    description:
-      "Effluent treatment chemicals including coagulants, flocculants, and pH adjusters for industrial wastewater management.",
-    applications: ["Effluent Treatment", "Municipal Water", "Recycling Systems"],
-    specs: {
-      form: "Liquid / Powder",
-      dosage: "As per application",
-      packaging: "25 kg Bag / IBC",
-    },
-    image: "/images/products/water-treatment.jpg",
-    featured: false,
-  },
-  {
-    id: "agrochemical-intermediates",
-    name: "Agrochemical Intermediates",
-    category: "Agrochemical Raw Materials",
-    description:
-      "High-quality chemical intermediates for the formulation of herbicides, insecticides, and fungicides.",
-    applications: ["Herbicide Formulation", "Insecticide Synthesis", "Fungicide Production"],
-    specs: {
-      purity: "98% min",
-      form: "Crystalline / Liquid",
-      packaging: "25 kg Fiber Drum / Bag",
-    },
-    image: "/images/products/agrochemical.jpg",
-    featured: false,
-  },
-] as const;
+export interface Product {
+  id: string;
+  name: string;
+  category: string;
+  description: string;
+  applications: string[];
+  image: string;
+  cas?: string;
+  purity?: string;
+}
 
 export const PRODUCT_CATEGORIES = [
+  "All",
   "Organic Solvents",
   "Polymer Resins",
-  "Surfactants & Emulsifiers",
-  "Chemical Additives",
-  "Treatment Solutions",
-  "Agrochemical Raw Materials",
+  "Surfactants",
+  "Intermediates",
+  "Specialty Additives",
 ] as const;
+
+export const PRODUCTS: Product[] = [
+  {
+    id: "alsc-001",
+    name: "High-Purity Acetone",
+    category: "Organic Solvents",
+    description: "Premium grade acetone for pharmaceutical and industrial applications. [Demo product — specifications are representative.]",
+    applications: ["Pharmaceuticals", "Cleaning Agents", "Chemical Synthesis"],
+    image: "/images/products/1.jpg",
+    cas: "67-64-1",
+    purity: "99.9%",
+  },
+  {
+    id: "alsc-002",
+    name: "Epoxy Resin ER-200",
+    category: "Polymer Resins",
+    description: "High-performance epoxy resin for coatings, adhesives, and composite materials. [Demo product.]",
+    applications: ["Coatings", "Adhesives", "Composites", "Electronics"],
+    image: "/images/products/2.jpg",
+  },
+  {
+    id: "alsc-003",
+    name: "Alkyl Benzene Sulfonate",
+    category: "Surfactants",
+    description: "Anionic surfactant for detergents, emulsifiers, and industrial cleaning formulations. [Demo product.]",
+    applications: ["Detergents", "Emulsifiers", "Industrial Cleaning"],
+    image: "/images/products/3.jpg",
+  },
+  {
+    id: "alsc-004",
+    name: "Pharma Intermediate PIP-100",
+    category: "Intermediates",
+    description: "Key intermediate for active pharmaceutical ingredient synthesis. [Demo product — for illustration only.]",
+    applications: ["API Synthesis", "Drug Development", "Research"],
+    image: "/images/products/4.jpg",
+    purity: "98.5%",
+  },
+  {
+    id: "alsc-005",
+    name: "UV Stabilizer UVS-50",
+    category: "Specialty Additives",
+    description: "Advanced UV stabilizer for polymers and coatings requiring extended weather resistance. [Demo product.]",
+    applications: ["Plastics", "Coatings", "Packaging", "Automotive"],
+    image: "/images/products/5.jpg",
+  },
+  {
+    id: "alsc-006",
+    name: "Polyethylene Glycol PEG-400",
+    category: "Organic Solvents",
+    description: "Versatile polyethylene glycol for pharmaceutical, cosmetic, and industrial applications. [Demo product.]",
+    applications: ["Pharmaceuticals", "Cosmetics", "Lubricants"],
+    image: "/images/products/6.jpg",
+    cas: "25322-68-3",
+  },
+];

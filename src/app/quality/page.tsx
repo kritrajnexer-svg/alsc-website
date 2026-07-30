@@ -1,9 +1,74 @@
 import PageHero from "@/components/PageHero";
+import { QUALITY_STEPS } from "@/data/timelines";
 
 export const metadata = {
-  title: "Quality Assurance | ALSC Private Limited",
+  title: "Quality Assurance",
   description: "ALSC Private Limited maintains rigorous quality assurance processes to deliver consistent, high-quality specialty chemicals.",
 };
+
+const TESTING_CAPABILITIES = [
+  {
+    title: "Chromatography",
+    description: "GC and HPLC systems for purity analysis, impurity profiling, and component quantification. [Placeholder: Add instrument details.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5" />
+      </svg>
+    ),
+  },
+  {
+    title: "Spectroscopy",
+    description: "FTIR, UV-Vis, and NMR for structural elucidation and identity confirmation. [Placeholder: Add spectroscopic methods.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M9 9l10.5-3m0 6.553v3.75a2.25 2.25 0 01-1.632 2.163l-1.32.377a1.803 1.803 0 11-.99-3.467l2.31-.66a2.25 2.25 0 001.632-2.163zm0 0V2.25L9 5.25v10.303m0 0v3.75a2.25 2.25 0 01-1.632 2.163l-1.32.377a1.803 1.803 0 01-.99-3.467l2.31-.66A2.25 2.25 0 009 15.553z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Wet Chemistry",
+    description: "Titration, Karl Fischer, and classical methods for routine parameter analysis. [Placeholder: Add wet chemistry details.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c.784.467 3.195 1.915 5.25 3.9M9.75 3.104c-2.6.964-5.416 1.004-7.5.625m14.25 5.94l-3.75-1.875m3.75 1.875L21 12m-5.25-5.921l3.75-1.875m-3.75 1.875v5.344M21 12v3.75" />
+      </svg>
+    ),
+  },
+  {
+    title: "Physical Testing",
+    description: "Viscosity, density, refractive index, melting point, and particle size analysis. [Placeholder: Add physical test methods.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Stability Testing",
+    description: "Accelerated and real-time stability studies per ICH guidelines. [Placeholder: Add stability program details.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Microbiology",
+    description: "Microbial limit testing and bioburden analysis for quality control. [Placeholder: Add microbiology capabilities.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+      </svg>
+    ),
+  },
+];
+
+const CERTIFICATES = [
+  { label: "Certificate of Analysis (CoA)", desc: "Detailed batch-specific analytical data for every shipment." },
+  { label: "Material Safety Data Sheet (MSDS)", desc: "Comprehensive safety and handling documentation." },
+  { label: "GHS Compliance", desc: "Globally Harmonized System compliant labeling and documentation." },
+  { label: "Batch Traceability", desc: "Full batch records with complete chain-of-custody documentation." },
+];
 
 export default function QualityPage() {
   return (
@@ -15,63 +80,128 @@ export default function QualityPage() {
       />
 
       <section className="section-padding bg-white" aria-labelledby="commitment-heading">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+        <div className="container-wide">
+          <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
             <div>
-              <h2 id="commitment-heading" className="font-display font-bold text-3xl text-navy-900 mb-6">
-                Our Quality Commitment
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Commitment</span>
+              <h2 id="commitment-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                Quality Is in Our Chemistry
               </h2>
-              <p className="text-navy-600 text-lg leading-relaxed mb-6">
-                Quality is embedded in every stage of our operations — from raw material inspection 
-                to final product release. [Placeholder: Add specific details about QC processes, 
-                testing protocols, or certifications.]
+              <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                Quality is embedded in every stage of our operations — from raw material inspection
+                to final product release.
+                <span className="placeholder-text ml-1">[Add specific details about QC processes.]</span>
+                <span className="placeholder-badge ml-2">Demo</span>
               </p>
-              <div className="space-y-4">
+              <div className="space-y-3">
                 {[
                   "Incoming raw material verification and testing",
                   "In-process quality monitoring at each production stage",
-                  "Final product analytical certification",
+                  "Final product analytical certification with CoA",
                   "Full batch traceability and documentation",
                   "Continuous improvement through internal audits",
                 ].map((item, i) => (
                   <div key={i} className="flex items-center gap-3">
-                    <span className="w-6 h-6 bg-brand-teal rounded-full flex items-center justify-center text-white text-xs font-bold" aria-hidden="true">✓</span>
-                    <span className="text-navy-600">{item}</span>
+                    <div className="w-6 h-6 bg-brand-teal rounded-full flex items-center justify-center flex-shrink-0">
+                      <svg className="w-3.5 h-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                      </svg>
+                    </div>
+                    <span className="text-body-sm text-navy-600">{item}</span>
                   </div>
                 ))}
               </div>
             </div>
-            <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden">
+            <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
               <img src="/images/quality-lab.jpg" alt="Quality control laboratory" className="w-full h-full object-cover" loading="lazy" />
             </div>
           </div>
 
-          <div className="grid sm:grid-cols-3 gap-8 mb-16">
-            {[
-              { title: "Testing Capabilities", desc: "[Placeholder: List analytical instruments and test methods]", icon: "🧪" },
-              { title: "Documentation", desc: "[Placeholder: Describe documentation and record-keeping practices]", icon: "📄" },
-              { title: "Audit Readiness", desc: "[Placeholder: Describe internal audit processes and standards]", icon: "🔍" },
-            ].map((item, i) => (
-              <div key={i} className="glass-card p-8 text-center">
-                <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="font-display font-semibold text-navy-900 mb-2">{item.title}</h3>
-                <p className="text-navy-600 text-sm">{item.desc}</p>
-              </div>
-            ))}
+          {/* QC Process Timeline */}
+          <div className="mb-20">
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">QC Process</span>
+              <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Our Quality Control Process
+              </h3>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                Five-stage quality assurance from raw material to final dispatch.
+              </p>
+            </div>
+            <div className="space-y-6">
+              {QUALITY_STEPS.map((step, i) => (
+                <div key={i} className="relative pl-14">
+                  <div className="absolute left-0 top-0 w-10 h-10 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-sm shadow-lg shadow-brand-teal/20">
+                    {i + 1}
+                  </div>
+                  {i < QUALITY_STEPS.length - 1 && (
+                    <div className="absolute left-[19px] top-10 bottom-0 w-0.5 bg-navy-200" aria-hidden="true" />
+                  )}
+                  <div className="glass-card p-5">
+                    <h4 className="font-display font-semibold text-body-base text-navy-900 mb-1">{step.title}</h4>
+                    <p className="text-body-sm text-navy-500">{step.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
 
-          <div className="glass-card p-8 lg:p-12 text-center">
-            <h3 className="font-display font-bold text-2xl text-navy-900 mb-4">
-              Certificates & Documentation
-            </h3>
-            <p className="text-navy-600 mb-6">
-              [Placeholder: Mention available certificates such as COA, MSDS, GHS compliance.]
-            </p>
+          {/* Testing Capabilities */}
+          <div className="mb-20">
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Testing Capabilities</span>
+              <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Analytical Excellence
+              </h3>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                State-of-the-art analytical instruments and validated test methods.
+              </p>
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {TESTING_CAPABILITIES.map((item, i) => (
+                <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
+                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                    {item.icon}
+                  </div>
+                  <h4 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h4>
+                  <p className="text-body-sm text-navy-500">{item.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Certificates */}
+          <div className="glass-card p-8 lg:p-12">
+            <div className="text-center mb-10">
+              <div className="w-16 h-16 bg-brand-teal/10 rounded-2xl flex items-center justify-center mx-auto mb-5 text-brand-teal">
+                <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                </svg>
+              </div>
+              <h3 className="font-display font-bold text-display-md text-navy-900 mb-4">
+                Certificates & Documentation
+              </h3>
+              <p className="text-body-lg text-navy-500 max-w-xl mx-auto mb-6">
+                Every product ships with complete quality documentation.
+                <span className="placeholder-badge ml-2">Demo</span>
+              </p>
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+              {CERTIFICATES.map((cert, i) => (
+                <div key={i} className="bg-navy-50 rounded-xl p-5 text-center">
+                  <h4 className="font-display font-semibold text-body-sm text-navy-900 mb-1">{cert.label}</h4>
+                  <p className="text-body-xs text-navy-500">{cert.desc}</p>
+                </div>
+              ))}
+            </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="#" className="inline-flex items-center px-6 py-3 bg-brand-blue text-white rounded-full font-semibold hover:bg-navy-800 transition-colors">
+              <a href="#" className="btn-primary">
+                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                </svg>
                 Download MSDS
               </a>
-              <a href="#" className="inline-flex items-center px-6 py-3 border-2 border-brand-blue text-brand-blue rounded-full font-semibold hover:bg-brand-blue hover:text-white transition-colors">
+              <a href="#" className="btn-secondary">
                 Request CoA
               </a>
             </div>

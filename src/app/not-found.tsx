@@ -1,22 +1,32 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "404 - Page Not Found | ALSC Private Limited",
+  title: "404 - Page Not Found",
 };
 
 export default function NotFound() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-navy-50 px-4">
       <div className="text-center max-w-lg">
-        <div className="text-8xl font-display font-extrabold text-brand-blue/20 mb-4">404</div>
-        <h1 className="font-display font-bold text-3xl text-navy-900 mb-4">Page Not Found</h1>
-        <p className="text-navy-500 mb-8">
+        <div className="flex justify-center mb-6">
+          <div className="w-24 h-24 bg-brand-teal/10 rounded-3xl flex items-center justify-center">
+            <svg className="w-12 h-12 text-brand-teal" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+            </svg>
+          </div>
+        </div>
+        <span className="text-label-sm text-brand-teal uppercase mb-3 block">Error 404</span>
+        <h1 className="font-display text-display-lg text-navy-900 mb-4 text-balance">Page Not Found</h1>
+        <p className="text-body-lg text-navy-500 mb-8">
           The page you are looking for might have been moved, deleted, or never existed.
         </p>
         <Link
           href="/"
-          className="inline-flex items-center px-8 py-4 bg-brand-blue text-white rounded-full font-semibold hover:bg-navy-800 transition-all duration-300"
+          className="btn-primary shadow-lg shadow-brand-teal/20"
         >
+          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+          </svg>
           Back to Home
         </Link>
       </div>

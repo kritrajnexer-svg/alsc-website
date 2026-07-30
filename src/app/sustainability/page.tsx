@@ -1,72 +1,148 @@
 import CTA from "@/components/CTA";
 import PageHero from "@/components/PageHero";
-import Link from "next/link";
+import { SUSTAINABILITY_GOALS } from "@/data/timelines";
 
 export const metadata = {
-  title: "Sustainability | ALSC Private Limited",
+  title: "Sustainability",
   description: "ALSC Private Limited is committed to sustainable chemical manufacturing practices and environmental responsibility.",
 };
+
+const APPROACH_ITEMS = [
+  {
+    title: "Waste Reduction",
+    description: "Implementing advanced waste minimization and recycling programs across all production units. [Placeholder: Add specific waste reduction metrics.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182" />
+      </svg>
+    ),
+  },
+  {
+    title: "Energy Efficiency",
+    description: "Reducing energy consumption through efficient processes and renewable energy adoption. [Placeholder: Detail energy conservation programs.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Water Management",
+    description: "Zero liquid discharge implementation and water recycling initiatives. [Placeholder: Add water stewardship goals.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247" />
+      </svg>
+    ),
+  },
+  {
+    title: "Emission Control",
+    description: "Advanced emission control systems to minimize environmental impact. [Placeholder: Describe emission reduction technologies.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0116.5 7.605" />
+      </svg>
+    ),
+  },
+  {
+    title: "Green Chemistry",
+    description: "Developing eco-friendly product alternatives and solvent-free processes. [Placeholder: Add green chemistry initiatives.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Community Engagement",
+    description: "Environmental education and community partnership programs. [Placeholder: Add CSR initiatives.]",
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+      </svg>
+    ),
+  },
+];
 
 export default function SustainabilityPage() {
   return (
     <main>
       <PageHero
         title="Sustainability"
-        description="Our commitment to responsible chemical manufacturing."
+        description="Our commitment to responsible chemical manufacturing and environmental stewardship."
         image="/images/sustainability.jpg"
       />
 
       <section className="section-padding bg-white" aria-labelledby="principles-heading">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div>
-              <h2 id="principles-heading" className="font-display font-bold text-3xl text-navy-900 mb-6">
-                Our Approach
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Approach</span>
+              <h2 id="principles-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                Chemistry for a Better Tomorrow
               </h2>
-              <p className="text-navy-600 text-lg leading-relaxed mb-6">
-                Sustainability is at the core of our operations. We continuously work to 
+              <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                Sustainability is at the core of our operations. We continuously work to
                 minimize environmental impact while delivering high-quality chemical products.
               </p>
-              <div className="grid grid-cols-2 gap-6">
-                {[
-                  { title: "Waste Reduction", desc: "[Placeholder: Describe waste minimization strategies]" },
-                  { title: "Energy Efficiency", desc: "[Placeholder: Describe energy conservation measures]" },
-                  { title: "Water Management", desc: "[Placeholder: Describe water recycling and usage]" },
-                  { title: "Emissions Control", desc: "[Placeholder: Describe emission reduction initiatives]" },
-                ].map((item, i) => (
-                  <div key={i} className="p-5 bg-navy-50 rounded-xl">
-                    <h3 className="font-display font-semibold text-navy-900 mb-1">{item.title}</h3>
-                    <p className="text-navy-600 text-sm">{item.desc}</p>
+              <p className="text-body-base text-navy-500 leading-relaxed">
+                From waste reduction to green chemistry, every decision at ALSC is guided
+                by our responsibility to the planet and future generations.
+                <span className="placeholder-text ml-1">[Add sustainability statement.]</span>
+                <span className="placeholder-badge ml-2">Demo</span>
+              </p>
+            </div>
+            <div className="grid grid-cols-2 gap-4">
+              {APPROACH_ITEMS.slice(0, 4).map((item, i) => (
+                <div key={i} className="p-5 bg-navy-50 rounded-xl hover:shadow-card-hover transition-shadow duration-300">
+                  <div className="w-10 h-10 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-3 text-brand-teal">
+                    {item.icon}
                   </div>
-                ))}
+                  <h3 className="font-display font-semibold text-body-sm text-navy-900 mb-1">{item.title}</h3>
+                  <p className="text-body-xs text-navy-500">{item.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {APPROACH_ITEMS.slice(4).map((item, i) => (
+              <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
+                <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                  {item.icon}
+                </div>
+                <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
+                <p className="text-body-sm text-navy-500">{item.description}</p>
               </div>
-            </div>
-            <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden">
-              <img src="/images/sustainability.jpg" alt="Sustainability initiatives" className="w-full h-full object-cover" loading="lazy" />
-            </div>
+            ))}
           </div>
         </div>
       </section>
 
       <section className="section-padding bg-navy-50" aria-labelledby="goals-heading">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="container-wide">
           <div className="text-center mb-12">
-            <h2 id="goals-heading" className="font-display font-bold text-3xl sm:text-4xl text-navy-900 mb-4">
-              Future Goals
+            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Future Goals</span>
+            <h2 id="goals-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              Our Sustainability Roadmap
             </h2>
+            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              Concrete targets guiding our environmental journey.
+              <span className="placeholder-badge ml-2">Demo</span>
+            </p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              "Implement advanced wastewater treatment systems",
-              "Increase renewable energy usage in operations",
-              "Develop eco-friendly product alternatives",
-              "Reduce carbon footprint across supply chain",
-              "Achieve [placeholder: relevant industry sustainability certification]",
-              "Community engagement and environmental education",
-            ].map((goal, i) => (
-              <div key={i} className="glass-card p-6 flex items-start gap-4">
-                <span className="w-8 h-8 bg-brand-teal rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" aria-hidden="true">{i + 1}</span>
-                <p className="text-navy-600 text-sm">{goal}</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {SUSTAINABILITY_GOALS.map((goal, i) => (
+              <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
+                <div className="flex items-start gap-4">
+                  <span className="w-10 h-10 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-body-sm flex-shrink-0 shadow-md shadow-brand-teal/20" aria-hidden="true">
+                    {goal.number}
+                  </span>
+                  <div>
+                    <h3 className="font-display font-semibold text-body-base text-navy-900 mb-1">{goal.title}</h3>
+                    <p className="text-body-sm text-navy-500">{goal.description}</p>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
@@ -75,7 +151,7 @@ export default function SustainabilityPage() {
 
       <CTA
         title="Building a Greener Future"
-        description="[Placeholder: Add sustainability vision statement.]"
+        description="Learn how ALSC is driving sustainable change in specialty chemical manufacturing."
         primaryLabel="Learn More"
         primaryHref="/about"
         secondaryLabel="Contact Us"

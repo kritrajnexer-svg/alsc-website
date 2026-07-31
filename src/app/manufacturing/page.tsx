@@ -1,8 +1,8 @@
 import { MANUFACTURING_STEPS, CAPABILITIES } from "@/data/timelines";
 import CTA from "@/components/CTA";
 import PageHero from "@/components/PageHero";
+import Reveal from "@/components/Reveal";
 import { IMAGES } from "@/data/images";
-import Link from "next/link";
 
 export const metadata = {
   title: "Manufacturing",
@@ -56,42 +56,46 @@ export default function ManufacturingPage() {
     <main>
       <PageHero
         title="Manufacturing Excellence"
-        description="State-of-the-art batch processing with stringent quality control at every stage — from raw material qualification to finished product dispatch."
+        description="Six steps. Zero shortcuts. Batch processing with a quality gate at every stage — from raw material qualification to certified dispatch."
         image={IMAGES.hero.bg}
       />
 
       <section className="section-padding bg-white" aria-labelledby="process-heading">
         <div className="container-wide">
-          <div className="text-center mb-16">
-            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Production Process</span>
-            <h2 id="process-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              From Raw Material to Delivery
-            </h2>
-            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              A systematic, quality-controlled approach at every stage of manufacturing.
-            </p>
-          </div>
+          <Reveal>
+            <div className="text-center mb-16">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Production Process</span>
+              <h2 id="process-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Six Steps. Zero Shortcuts.
+              </h2>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                Every batch travels the same disciplined route — from dock to dispatch — with quality gates that don't bend.
+              </p>
+            </div>
+          </Reveal>
 
           <div className="relative">
             <div className="hidden lg:block absolute top-12 left-0 right-0 h-0.5 bg-gradient-to-r from-brand-teal via-navy-200 to-brand-teal" aria-hidden="true" />
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 lg:gap-4">
               {MANUFACTURING_STEPS.map((step, index) => (
-                <div key={index} className="relative flex flex-col items-center">
-                  {index < MANUFACTURING_STEPS.length - 1 && (
-                    <div className="lg:hidden absolute top-12 left-1/2 w-0.5 h-[calc(100%+1.5rem)] bg-navy-200 -translate-x-1/2" aria-hidden="true" />
-                  )}
-                  <div className="glass-card p-6 text-center h-full w-full hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 relative z-10">
-                    <div className="w-12 h-12 mx-auto mb-4 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-lg shadow-lg shadow-brand-teal/20" aria-hidden="true">
-                      {step.step}
+                <Reveal key={index} delay={index * 100}>
+                  <div className="relative flex flex-col items-center h-full">
+                    {index < MANUFACTURING_STEPS.length - 1 && (
+                      <div className="lg:hidden absolute top-12 left-1/2 w-0.5 h-[calc(100%+1.5rem)] bg-navy-200 -translate-x-1/2" aria-hidden="true" />
+                    )}
+                    <div className="glass-card p-6 text-center h-full w-full hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 relative z-10">
+                      <div className="w-12 h-12 mx-auto mb-4 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-lg shadow-lg shadow-brand-teal/20" aria-hidden="true">
+                        {step.step}
+                      </div>
+                      <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{step.title}</h3>
+                      <p className="text-body-sm text-navy-500 mb-3">{step.description}</p>
+                      <span className="inline-block text-body-xs font-semibold text-brand-teal bg-brand-teal/10 px-3 py-1 rounded-full">
+                        {step.duration}
+                      </span>
                     </div>
-                    <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{step.title}</h3>
-                    <p className="text-body-sm text-navy-500 mb-3">{step.description}</p>
-                    <span className="inline-block text-body-xs font-semibold text-brand-teal bg-brand-teal/10 px-3 py-1 rounded-full">
-                      {step.duration}
-                    </span>
                   </div>
-                </div>
+                </Reveal>
               ))}
             </div>
           </div>
@@ -100,28 +104,32 @@ export default function ManufacturingPage() {
 
       <section className="section-padding bg-navy-50" aria-labelledby="capabilities-heading">
         <div className="container-wide">
-          <div className="text-center mb-12">
-            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Capabilities</span>
-            <h2 id="capabilities-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              What We Can Do
-            </h2>
-            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              End-to-end manufacturing services from lab-scale feasibility through pilot optimization to commercial production.
-            </p>
-          </div>
+          <Reveal>
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Capabilities</span>
+              <h2 id="capabilities-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Engineered to Scale
+              </h2>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                Lab-scale feasibility, pilot optimization, and metric-ton production under one roof — so your molecule never has to change partners mid-journey.
+              </p>
+            </div>
+          </Reveal>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {CAPABILITIES.map((cap, i) => (
-              <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
-                <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
-                  {CAPABILITY_ICONS[cap.icon] || (
-                    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12a7.5 7.5 0 1115 0 7.5 7.5 0 01-15 0z" />
-                    </svg>
-                  )}
+              <Reveal key={i} delay={i * 80}>
+                <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
+                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                    {CAPABILITY_ICONS[cap.icon] || (
+                      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12a7.5 7.5 0 1115 0 7.5 7.5 0 01-15 0z" />
+                      </svg>
+                    )}
+                  </div>
+                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{cap.title}</h3>
+                  <p className="text-body-sm text-navy-500">{cap.description}</p>
                 </div>
-                <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{cap.title}</h3>
-                <p className="text-body-sm text-navy-500">{cap.description}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -130,35 +138,41 @@ export default function ManufacturingPage() {
       <section className="section-padding bg-white" aria-labelledby="facility-heading">
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Facility</span>
-              <h2 id="facility-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
-                Modern Facility at Saykha GIDC
-              </h2>
-              <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
-                Our manufacturing facility at Saykha GIDC, Gujarat, spans multiple production blocks equipped with jacketed stainless steel (SS 316) and glass-lined reactors, fractional distillation columns, solvent recovery systems, and a fully equipped QC laboratory. Each production block operates with independent utility connections and dedicated process control, enabling concurrent multi-product campaigns.
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {FACILITY_FEATURES.map((feature, i) => (
-                  <div key={i} className="flex items-center gap-3 text-body-sm text-navy-600">
-                    <svg className="w-5 h-5 text-brand-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                    </svg>
-                    {feature}
-                  </div>
-                ))}
+            <Reveal direction="left">
+              <div>
+                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Facility</span>
+                <h2 id="facility-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                  One Plant. Every Stage of Scale.
+                </h2>
+                <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                  At Saykha GIDC, Gujarat, our production blocks run jacketed stainless steel (SS 316) and glass-lined reactors, fractional distillation columns, solvent recovery systems, and a fully equipped QC laboratory. Each block operates on independent utilities and dedicated process control — so concurrent multi-product campaigns stay clean, contained, and on schedule.
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {FACILITY_FEATURES.map((feature, i) => (
+                    <Reveal key={i} delay={i * 60}>
+                      <div className="flex items-center gap-3 text-body-sm text-navy-600">
+                        <svg className="w-5 h-5 text-brand-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                        </svg>
+                        {feature}
+                      </div>
+                    </Reveal>
+                  ))}
+                </div>
               </div>
-            </div>
-            <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
-              <img src={IMAGES.facility} alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
-            </div>
+            </Reveal>
+            <Reveal direction="right" delay={100}>
+              <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
+                <img src={IMAGES.facility} alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
+              </div>
+            </Reveal>
           </div>
         </div>
       </section>
 
       <CTA
         title="Explore Our Products"
-        description="Discover our range of specialty chemicals designed for your industry."
+        description="Discover the range of specialty chemicals we manufacture — every one traceable to a batch, a spec, and a Certificate of Analysis."
         primaryLabel="Browse Products"
         primaryHref="/products"
         secondaryLabel="Contact Us"

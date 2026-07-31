@@ -1,5 +1,6 @@
 import CTA from "@/components/CTA";
 import PageHero from "@/components/PageHero";
+import Reveal from "@/components/Reveal";
 import { IMAGES } from "@/data/images";
 
 export const metadata = {
@@ -80,39 +81,42 @@ export default function InfrastructurePage() {
     <main>
       <PageHero
         title="Our Infrastructure"
-        description="Modern manufacturing facility at Saykha GIDC designed for precision chemical processing, rigorous quality control, and operational safety."
+        description="Built to industrial grade — reactors, labs, and utilities engineered for precision chemical processing, rigorous QC, and uncompromising safety."
         image={IMAGES.facility}
       />
 
       <section className="section-padding bg-white" aria-labelledby="gallery-heading">
         <div className="container-wide">
-          <div className="text-center mb-12">
-            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Facility Gallery</span>
-            <h2 id="gallery-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              Inside ALSC
-            </h2>
-            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              A glimpse into our manufacturing plant, analytical laboratories, and support infrastructure at Saykha GIDC.
-            </p>
-          </div>
+          <Reveal>
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Walk the Plant</span>
+              <h2 id="gallery-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Inside the Plant
+              </h2>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                Reactor floors, QC benches, and control rooms — a look at where your chemistry actually happens.
+              </p>
+            </div>
+          </Reveal>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 auto-rows-[120px] md:auto-rows-[160px]">
             {GALLERY_ITEMS.map((item, i) => (
-              <div
-                key={i}
-                className={`${item.span} bg-navy-100 rounded-xl overflow-hidden relative group cursor-pointer`}
-              >
-                <img
-                  src={item.image}
-                  alt={item.label}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                <span className="absolute bottom-2 left-2 text-body-xs text-white font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  {item.label}
-                </span>
-              </div>
+              <Reveal key={i} delay={(i % 4) * 80} className={item.span}>
+                <div
+                  className="bg-navy-100 rounded-xl overflow-hidden relative group cursor-pointer h-full"
+                >
+                  <img
+                    src={item.image}
+                    alt={item.label}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <span className="absolute bottom-2 left-2 text-body-xs text-white font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    {item.label}
+                  </span>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -120,32 +124,36 @@ export default function InfrastructurePage() {
 
       <section className="section-padding bg-navy-50" aria-labelledby="features-heading">
         <div className="container-wide">
-          <div className="text-center mb-12">
-            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Infrastructure</span>
-            <h2 id="features-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              Key Infrastructure Features
-            </h2>
-            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              Built for precision, performance, safety, and reliability in specialty chemical manufacturing.
-            </p>
-          </div>
+          <Reveal>
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Infrastructure</span>
+              <h2 id="features-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Where Precision Lives
+              </h2>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                Every square foot at Saykha GIDC exists for one purpose: to make your chemistry at scale, safely, and reproducibly.
+              </p>
+            </div>
+          </Reveal>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {FEATURES.map((item, i) => (
-              <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
-                <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
-                  {item.icon}
+              <Reveal key={i} delay={(i % 3) * 100}>
+                <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
+                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                    {item.icon}
+                  </div>
+                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
+                  <p className="text-body-sm text-navy-500">{item.description}</p>
                 </div>
-                <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
-                <p className="text-body-sm text-navy-500">{item.description}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <CTA
-        title="Visit Our Facility"
-        description="Schedule a tour to see our infrastructure and capabilities firsthand."
+        title="See the Plant Yourself"
+        description="Schedule a walkthrough of the reactor floor, the QC lab, and the utility block — judge our infrastructure the way you'd audit any supplier."
         primaryLabel="Schedule a Visit"
         primaryHref="/contact"
         secondaryLabel="Download Brochure"

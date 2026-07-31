@@ -1,5 +1,6 @@
 import { INDUSTRIES } from "@/data/industries";
 import PageHero from "@/components/PageHero";
+import Reveal from "@/components/Reveal";
 import { IMAGES } from "@/data/images";
 import Link from "next/link";
 
@@ -46,58 +47,61 @@ export default function IndustriesPage() {
     <main>
       <PageHero
         title="Industries We Serve"
-        description="Delivering high-purity specialty chemical solutions across pharmaceutical, agrochemical, textile, oil and gas, construction, and coatings sectors."
+        description="One facility, six industries, infinite applications. High-purity specialty chemicals tuned to the demands of each sector."
         image={IMAGES.hero.bg}
       />
 
       <section className="section-padding bg-white" aria-labelledby="grid-heading">
         <div className="container-wide">
-          <div className="text-center mb-12">
-            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Expertise</span>
-            <h2 id="grid-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              Solutions for Every Industry
-            </h2>
-            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              Our product portfolio spans organic solvents, polymer resins, surfactants, intermediates, and specialty additives — each formulated to meet the specific purity, performance, and regulatory requirements of the target industry.
-            </p>
-          </div>
+          <Reveal>
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Where We Work</span>
+              <h2 id="grid-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Every Industry Has Its Chemistry
+              </h2>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                Pharma needs purity. Textiles need consistency. Oil and gas needs toughness. One plant delivers all of it — because every batch is made to the specification that matters most: yours.
+              </p>
+            </div>
+          </Reveal>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {INDUSTRIES.map((industry) => (
-              <div
-                key={industry.id}
-                className="group glass-card overflow-hidden hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5"
-              >
-                <div className="aspect-video bg-navy-100 overflow-hidden relative">
-                  <img
-                    src={industry.image}
-                    alt={industry.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-navy-900/70 to-transparent" />
-                  <div className="absolute bottom-4 left-4 right-4 flex items-center gap-3">
-                    <div className="w-10 h-10 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center text-white flex-shrink-0">
-                      {INDUSTRY_ICONS[industry.icon]}
+            {INDUSTRIES.map((industry, index) => (
+              <Reveal key={industry.id} delay={(index % 3) * 100}>
+                <div
+                  className="group glass-card overflow-hidden hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full"
+                >
+                  <div className="aspect-video bg-navy-100 overflow-hidden relative">
+                    <img
+                      src={industry.image}
+                      alt={industry.name}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-navy-900/70 to-transparent" />
+                    <div className="absolute bottom-4 left-4 right-4 flex items-center gap-3">
+                      <div className="w-10 h-10 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                        {INDUSTRY_ICONS[industry.icon]}
+                      </div>
+                      <h3 className="font-display font-bold text-display-sm text-white">{industry.name}</h3>
                     </div>
-                    <h3 className="font-display font-bold text-display-sm text-white">{industry.name}</h3>
+                  </div>
+                  <div className="p-6">
+                    <p className="text-body-sm text-navy-500 mb-4">{industry.description}</p>
+                    <span className="text-body-xs font-semibold text-navy-400 uppercase tracking-wider">Solutions</span>
+                    <ul className="mt-3 space-y-2">
+                      {industry.solutions.map((solution, i) => (
+                        <li key={i} className="flex items-center gap-2 text-body-sm text-navy-600">
+                          <svg className="w-4 h-4 text-brand-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                          </svg>
+                          {solution}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
-                <div className="p-6">
-                  <p className="text-body-sm text-navy-500 mb-4">{industry.description}</p>
-                  <span className="text-body-xs font-semibold text-navy-400 uppercase tracking-wider">Solutions</span>
-                  <ul className="mt-3 space-y-2">
-                    {industry.solutions.map((solution, i) => (
-                      <li key={i} className="flex items-center gap-2 text-body-sm text-navy-600">
-                        <svg className="w-4 h-4 text-brand-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                        </svg>
-                        {solution}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -105,28 +109,30 @@ export default function IndustriesPage() {
 
       <section className="section-padding bg-navy-50" aria-labelledby="not-found-heading">
         <div className="container-wide text-center">
-          <div className="max-w-xl mx-auto">
-            <div className="w-16 h-16 bg-brand-teal/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
-              <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
-              </svg>
+          <Reveal direction="zoom">
+            <div className="max-w-xl mx-auto">
+              <div className="w-16 h-16 bg-brand-teal/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
+                <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                </svg>
+              </div>
+              <h2 id="not-found-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                Your Industry Isn't Listed?
+              </h2>
+              <p className="text-body-lg text-navy-500 mb-8">
+                Neither were our last few. We develop custom formulations and specialty blends for niche applications all the time — send us your spec, and if the chemistry exists, we'll find the route.
+              </p>
+              <Link
+                href="/contact"
+                className="btn-primary shadow-lg shadow-brand-teal/20"
+              >
+                Speak with Our Team
+                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </Link>
             </div>
-            <h2 id="not-found-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              Looking for a Specific Industry?
-            </h2>
-            <p className="text-body-lg text-navy-500 mb-8">
-              We also develop custom formulations and specialty blends for niche applications not listed here. Contact our technical team to discuss your specific requirements.
-            </p>
-            <Link
-              href="/contact"
-              className="btn-primary shadow-lg shadow-brand-teal/20"
-            >
-              Speak with Our Team
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-              </svg>
-            </Link>
-          </div>
+          </Reveal>
         </div>
       </section>
     </main>

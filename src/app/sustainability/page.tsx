@@ -1,5 +1,6 @@
 import CTA from "@/components/CTA";
 import PageHero from "@/components/PageHero";
+import Reveal from "@/components/Reveal";
 import { IMAGES } from "@/data/images";
 import { SUSTAINABILITY_GOALS } from "@/data/timelines";
 
@@ -70,47 +71,53 @@ export default function SustainabilityPage() {
     <main>
       <PageHero
         title="Sustainability"
-        description="Integrating environmental responsibility into every aspect of chemical manufacturing — from solvent recovery and energy optimization to zero liquid discharge and green chemistry."
+        description="Progress without compromise. Solvent recovery, energy optimization, zero liquid discharge, and green chemistry — built into how we manufacture, not bolted on after."
         image={IMAGES.sustainability}
       />
 
       <section className="section-padding bg-white" aria-labelledby="principles-heading">
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
-            <div>
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Approach</span>
-              <h2 id="principles-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
-                Chemistry for a Better Tomorrow
-              </h2>
-              <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
-                Sustainability is integrated into every decision at ALSC. Our environmental management system covers solvent recovery targeting 80%+ recycling, zero liquid discharge implementation, continuous emissions monitoring, and systematic reduction of energy and water intensity per batch.
-              </p>
-              <p className="text-body-base text-navy-500 leading-relaxed">
-                We believe responsible chemistry and commercial success go hand in hand. Our green chemistry program actively replaces hazardous solvents with safer alternatives, reduces waste at source through process intensification, and develops bio-catalytic routes for key product lines.
-              </p>
-            </div>
+            <Reveal direction="left">
+              <div>
+                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Approach</span>
+                <h2 id="principles-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                  Clean Chemistry, Clear Conscience
+                </h2>
+                <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                  Sustainability isn't a CSR slide at ALSC — it's the process. We recover solvents targeting 80%+ recycling, run a zero liquid discharge plant, monitor every emissions stream, and track energy and water intensity per batch like the KPIs they are.
+                </p>
+                <p className="text-body-base text-navy-500 leading-relaxed">
+                  We believe responsible chemistry and commercial success go hand in hand. Our green chemistry program replaces hazardous solvents with safer alternatives, cuts waste at source through process intensification, and develops bio-catalytic routes for key product lines — because the cleanest route is usually the best route.
+                </p>
+              </div>
+            </Reveal>
             <div className="grid grid-cols-2 gap-4">
               {APPROACH_ITEMS.slice(0, 4).map((item, i) => (
-                <div key={i} className="p-5 bg-navy-50 rounded-xl hover:shadow-card-hover transition-shadow duration-300">
-                  <div className="w-10 h-10 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-3 text-brand-teal">
-                    {item.icon}
+                <Reveal key={i} direction="right" delay={i * 100}>
+                  <div className="p-5 bg-navy-50 rounded-xl hover:shadow-card-hover transition-shadow duration-300 h-full">
+                    <div className="w-10 h-10 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-3 text-brand-teal">
+                      {item.icon}
+                    </div>
+                    <h3 className="font-display font-semibold text-body-sm text-navy-900 mb-1">{item.title}</h3>
+                    <p className="text-body-xs text-navy-500">{item.description}</p>
                   </div>
-                  <h3 className="font-display font-semibold text-body-sm text-navy-900 mb-1">{item.title}</h3>
-                  <p className="text-body-xs text-navy-500">{item.description}</p>
-                </div>
+                </Reveal>
               ))}
             </div>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {APPROACH_ITEMS.slice(4).map((item, i) => (
-              <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
-                <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
-                  {item.icon}
+              <Reveal key={i} delay={(i % 3) * 100}>
+                <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
+                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                    {item.icon}
+                  </div>
+                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
+                  <p className="text-body-sm text-navy-500">{item.description}</p>
                 </div>
-                <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
-                <p className="text-body-sm text-navy-500">{item.description}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -118,28 +125,32 @@ export default function SustainabilityPage() {
 
       <section className="section-padding bg-navy-50" aria-labelledby="goals-heading">
         <div className="container-wide">
-          <div className="text-center mb-12">
-            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Future Goals</span>
-            <h2 id="goals-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              Our Sustainability Roadmap
-            </h2>
-            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              Concrete targets guiding our environmental journey through 2030.
-            </p>
-          </div>
+          <Reveal>
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Future Goals</span>
+              <h2 id="goals-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                The 2030 Roadmap
+              </h2>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                Concrete targets, measured every quarter, reported without spin.
+              </p>
+            </div>
+          </Reveal>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {SUSTAINABILITY_GOALS.map((goal, i) => (
-              <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
-                <div className="flex items-start gap-4">
-                  <span className="w-10 h-10 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-body-sm flex-shrink-0 shadow-md shadow-brand-teal/20" aria-hidden="true">
-                    {goal.number}
-                  </span>
-                  <div>
-                    <h3 className="font-display font-semibold text-body-base text-navy-900 mb-1">{goal.title}</h3>
-                    <p className="text-body-sm text-navy-500">{goal.description}</p>
+              <Reveal key={i} delay={(i % 3) * 100}>
+                <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
+                  <div className="flex items-start gap-4">
+                    <span className="w-10 h-10 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-body-sm flex-shrink-0 shadow-md shadow-brand-teal/20" aria-hidden="true">
+                      {goal.number}
+                    </span>
+                    <div>
+                      <h3 className="font-display font-semibold text-body-base text-navy-900 mb-1">{goal.title}</h3>
+                      <p className="text-body-sm text-navy-500">{goal.description}</p>
+                    </div>
                   </div>
                 </div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -147,8 +158,8 @@ export default function SustainabilityPage() {
 
       <CTA
         title="Building a Greener Future"
-        description="Learn how ALSC is driving sustainable change in specialty chemical manufacturing."
-        primaryLabel="Learn More"
+        description="Sustainability isn't a side project — it's how we run the plant. See the numbers behind our roadmap."
+        primaryLabel="Read Our Approach"
         primaryHref="/about"
         secondaryLabel="Contact Us"
         secondaryHref="/contact"

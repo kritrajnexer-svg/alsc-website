@@ -1,8 +1,8 @@
 import CTA from "@/components/CTA";
 import PageHero from "@/components/PageHero";
+import Reveal from "@/components/Reveal";
 import { SITE } from "@/data/site";
 import { IMAGES } from "@/data/images";
-import Link from "next/link";
 
 export const metadata = {
   title: "About Us",
@@ -11,7 +11,7 @@ export const metadata = {
 
 const VALUES = [
   {
-    title: "Quality First",
+    title: "Batches Without Compromise",
     description: "Every batch released only after full analytical clearance by GC, HPLC, FTIR, and wet chemistry methods against validated specifications.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -20,7 +20,7 @@ const VALUES = [
     ),
   },
   {
-    title: "Innovation Driven",
+    title: "Curiosity at Industrial Scale",
     description: "Continuous R&D investment in process optimization, route selection, impurity profiling, and green chemistry alternatives.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -29,7 +29,7 @@ const VALUES = [
     ),
   },
   {
-    title: "Customer-Centric",
+    title: "Your Specs, Our Obsession",
     description: "Dedicated technical support team providing formulation assistance, application testing, and custom synthesis program management.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -38,7 +38,7 @@ const VALUES = [
     ),
   },
   {
-    title: "Safety First",
+    title: "Safety in Every Bond",
     description: "Process hazard analysis, HAZOP studies, and stringent safety protocols including gas detection, fire suppression, and emergency response systems.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -47,7 +47,7 @@ const VALUES = [
     ),
   },
   {
-    title: "Sustainable Practices",
+    title: "Chemistry That Gives Back",
     description: "Solvent recovery targeting 80%+ recycling, zero liquid discharge implementation, and continuous emissions monitoring across all production streams.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -56,7 +56,7 @@ const VALUES = [
     ),
   },
   {
-    title: "Regulatory Compliance",
+    title: "Documentation Beyond Doubt",
     description: "Products manufactured in compliance with applicable regulatory frameworks with full batch traceability, stability data, and GHS-compliant documentation.",
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -67,12 +67,12 @@ const VALUES = [
 ];
 
 const WHY_CHOOSE = [
-  { title: "State-of-the-Art Facility", description: "Manufacturing plant at Saykha GIDC equipped with jacketed SS/GL reactors from 500 L to 10,000 L, fractional distillation columns, solvent recovery systems, and automated process control." },
-  { title: "Experienced Team", description: "Team of skilled organic chemists, chemical engineers, and QC analysts with collective expertise spanning process development, scale-up, and regulatory compliance." },
-  { title: "Scalable Production", description: "Flexible capacity supporting gram-scale R&D batches through pilot plant optimization to metric-ton commercial production with full analytical support at every stage." },
-  { title: "Timely Delivery", description: "Integrated logistics network ensuring consistent on-time delivery across domestic and international markets with proper hazardous material handling and documentation." },
-  { title: "Technical Support", description: "In-house application lab providing formulation development, compatability testing, and analytical method development for customer-specific requirements." },
-  { title: "Competitive Pricing", description: "Cost-optimized manufacturing through process intensification, solvent recycling, and efficient raw material sourcing without compromising purity or safety standards." },
+  { title: "Built for the Hard Batches", description: "Manufacturing plant at Saykha GIDC equipped with jacketed SS/GL reactors from 500 L to 10,000 L, fractional distillation columns, solvent recovery systems, and automated process control." },
+  { title: "Chemists, Not Just Suppliers", description: "Team of skilled organic chemists, chemical engineers, and QC analysts with collective expertise spanning process development, scale-up, and regulatory compliance." },
+  { title: "From Grams to Metric Tons", description: "Flexible capacity supporting gram-scale R&D batches through pilot plant optimization to metric-ton commercial production with full analytical support at every stage." },
+  { title: "On Time, Every Time", description: "Integrated logistics network ensuring consistent on-time delivery across domestic and international markets with proper hazardous material handling and documentation." },
+  { title: "Answers, Not Auto-Replies", description: "In-house application lab providing formulation development, compatibility testing, and analytical method development for customer-specific requirements." },
+  { title: "Purity Shouldn't Cost a Premium", description: "Cost-optimized manufacturing through process intensification, solvent recycling, and efficient raw material sourcing without compromising purity or safety standards." },
 ];
 
 export default function AboutPage() {
@@ -80,36 +80,40 @@ export default function AboutPage() {
     <main>
       <PageHero
         title="About ALSC"
-        description="A Gujarat-based specialty chemical manufacturer delivering high-purity organic solvents, polymer resins, surfactants, and pharmaceutical intermediates to industries worldwide."
+        description="Chemistry with character. A Gujarat-based specialty chemical manufacturer delivering high-purity organic solvents, polymer resins, surfactants, and pharmaceutical intermediates — batch after certified batch."
         image={IMAGES.hero.about}
       />
 
       <section className="section-padding bg-white" aria-labelledby="mission-heading">
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Mission</span>
-              <h2 id="mission-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
-                Precision Chemistry, Uncompromising Quality
-              </h2>
-              <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
-                To deliver high-purity specialty chemicals that empower industries while maintaining the highest standards of safety, sustainability, and regulatory compliance.
-              </p>
-              <p className="text-body-base text-navy-500 leading-relaxed">
-                ALSC Private Limited brings together advanced chemical processing infrastructure, rigorous quality systems, and deep technical expertise. Every batch undergoes comprehensive analytical testing by GC, HPLC, FTIR, and Karl Fischer methods before release. Our commitment to precision drives everything from raw material qualification to finished product dispatch.
-              </p>
-            </div>
+            <Reveal direction="left">
+              <div>
+                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Mission</span>
+                <h2 id="mission-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                  Chemistry with Character
+                </h2>
+                <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                  To put molecules to work for human progress — cleanly, safely, and on spec — so the industries that heal, feed, build, and protect can trust the chemistry underneath their products.
+                </p>
+                <p className="text-body-base text-navy-500 leading-relaxed">
+                  ALSC Private Limited brings together advanced chemical processing infrastructure, rigorous quality systems, and deep technical expertise. Every batch undergoes comprehensive analytical testing by GC, HPLC, FTIR, and Karl Fischer methods before release. Our commitment to precision drives everything from raw material qualification to finished product dispatch.
+                </p>
+              </div>
+            </Reveal>
             <div className="space-y-6">
               {VALUES.map((val, i) => (
-                <div key={i} className="flex gap-4 group">
-                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0 text-brand-teal group-hover:bg-brand-teal group-hover:text-white transition-all duration-300">
-                    {val.icon}
+                <Reveal key={i} direction="right" delay={i * 80}>
+                  <div className="flex gap-4 group">
+                    <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0 text-brand-teal group-hover:bg-brand-teal group-hover:text-white transition-all duration-300">
+                      {val.icon}
+                    </div>
+                    <div>
+                      <h3 className="font-display font-semibold text-navy-900 mb-1">{val.title}</h3>
+                      <p className="text-body-sm text-navy-500">{val.description}</p>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-display font-semibold text-navy-900 mb-1">{val.title}</h3>
-                    <p className="text-body-sm text-navy-500">{val.description}</p>
-                  </div>
-                </div>
+                </Reveal>
               ))}
             </div>
           </div>
@@ -118,21 +122,25 @@ export default function AboutPage() {
 
       <section className="section-padding bg-navy-50" aria-labelledby="why-heading">
         <div className="container-wide">
-          <div className="text-center mb-12">
-            <span className="text-label-sm text-brand-teal uppercase mb-3 block">Why Choose ALSC</span>
-            <h2 id="why-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
-              What Sets Us Apart
-            </h2>
-            <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
-              Key differentiators that make ALSC your trusted partner in specialty chemical manufacturing.
-            </p>
-          </div>
+          <Reveal>
+            <div className="text-center mb-12">
+              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Why Choose ALSC</span>
+              <h2 id="why-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                The Difference Is in the Details
+              </h2>
+              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                We measure ourselves the way you'll measure us — in yield, in purity, in on-time dispatches, and in chemistry that performs the first time.
+              </p>
+            </div>
+          </Reveal>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {WHY_CHOOSE.map((item, i) => (
-              <div key={i} className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5">
-                <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
-                <p className="text-body-sm text-navy-500">{item.description}</p>
-              </div>
+              <Reveal key={i} delay={i * 80}>
+                <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
+                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
+                  <p className="text-body-sm text-navy-500">{item.description}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -141,35 +149,43 @@ export default function AboutPage() {
       <section className="section-padding bg-white">
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="aspect-video lg:aspect-auto lg:h-full bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
-              <img src={IMAGES.facility} alt="ALSC facility at Saykha GIDC" className="w-full h-full object-cover" loading="lazy" />
-            </div>
-            <div>
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Facility</span>
-              <h2 className="font-display text-display-lg text-navy-900 mb-6 text-balance">
-                Manufacturing at Saykha GIDC
-              </h2>
-              <p className="text-body-base text-navy-600 leading-relaxed mb-6">
-                Our facility spans dedicated production blocks for organic solvents, polymer resins, surfactants, and specialty intermediates. Each block is equipped with its own utility connections, process control systems, and safety infrastructure, enabling parallel production campaigns without cross-contamination risk.
-              </p>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="glass-card p-4 text-center">
-                  <p className="font-display font-bold text-2xl text-brand-teal">500&ndash;10,000 L</p>
-                  <p className="text-body-xs text-navy-500">Reactor Capacity Range</p>
-                </div>
-                <div className="glass-card p-4 text-center">
-                  <p className="font-display font-bold text-2xl text-brand-teal">&minus;10 to 200&deg;C</p>
-                  <p className="text-body-xs text-navy-500">Operating Temperature Range</p>
+            <Reveal direction="left">
+              <div className="aspect-video lg:aspect-auto lg:h-full bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
+                <img src={IMAGES.facility} alt="ALSC facility at Saykha GIDC" className="w-full h-full object-cover" loading="lazy" />
+              </div>
+            </Reveal>
+            <Reveal direction="right" delay={100}>
+              <div>
+                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Facility</span>
+                <h2 className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                  Manufacturing at Saykha GIDC
+                </h2>
+                <p className="text-body-base text-navy-600 leading-relaxed mb-6">
+                  Our facility spans dedicated production blocks for organic solvents, polymer resins, surfactants, and specialty intermediates. Each block runs on its own utility connections, process control systems, and safety infrastructure — so parallel campaigns never cross paths, and your product never sees contamination.
+                </p>
+                <div className="grid grid-cols-2 gap-4">
+                  <Reveal delay={150}>
+                    <div className="glass-card p-4 text-center">
+                      <p className="font-display font-bold text-2xl text-brand-teal">500&ndash;10,000 L</p>
+                      <p className="text-body-xs text-navy-500">Reactor Capacity Range</p>
+                    </div>
+                  </Reveal>
+                  <Reveal delay={250}>
+                    <div className="glass-card p-4 text-center">
+                      <p className="font-display font-bold text-2xl text-brand-teal">&minus;10 to 200&deg;C</p>
+                      <p className="text-body-xs text-navy-500">Operating Temperature Range</p>
+                    </div>
+                  </Reveal>
                 </div>
               </div>
-            </div>
+            </Reveal>
           </div>
         </div>
       </section>
 
       <CTA
         title="Ready to Partner with ALSC?"
-        description="Contact us to discuss your chemical requirements and discover how we can support your business."
+        description="Tell us the molecule. We'll bring the plant, the people, and the documentation to make it real."
         primaryLabel="Request a Quote"
         primaryHref="/contact"
         secondaryLabel="View Products"

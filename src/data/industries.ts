@@ -8,11 +8,11 @@ export interface Industry {
 }
 
 export const INDUSTRY_IMAGES: Record<string, string> = {
-  pharma: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+  pharma: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=800&q=80",
   agro: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80",
-  textiles: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+  textiles: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
   oil: "https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?w=800&q=80",
-  construction: "https://images.unsplash.com/photo-1541888946425-d81bb788871e?w=800&q=80",
+  construction: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80",
   paints: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80",
 };
 

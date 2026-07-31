@@ -19,11 +19,11 @@ export const PRODUCT_CATEGORIES = [
 ] as const;
 
 export const PRODUCT_IMAGES = [
-  "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80",
+  "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80",
+  "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
   "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
-  "https://images.unsplash.com/photo-1563770660941-10a75e2c1ad5?w=800&q=80",
+  "https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&q=80",
   "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
-  "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80",
   "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=800&q=80",
 ];
 

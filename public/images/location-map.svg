@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g stroke="#cbd5e1" stroke-width="1" fill="none">
+    <path d="M0 80 Q200 60 400 90 T800 70"/>
+    <path d="M0 160 Q150 140 350 170 T800 150"/>
+    <path d="M0 240 Q250 220 450 250 T800 230"/>
+    <path d="M0 320 Q180 300 380 330 T800 310"/>
+    <path d="M0 400 Q220 380 420 410 T800 390"/>
+    <path d="M120 0 Q100 150 130 300 T110 450"/>
+    <path d="M260 0 Q240 140 270 290 T250 450"/>
+    <path d="M400 0 Q380 160 410 310 T390 450"/>
+    <path d="M540 0 Q520 150 550 300 T530 450"/>
+    <path d="M680 0 Q660 140 690 290 T670 450"/>
+  </g>
+  <g fill="#94a3b8" font-family="Inter, sans-serif" font-size="11" letter-spacing="1">
+    <text x="60" y="105">GIDC Road</text>
+    <text x="320" y="195">NH 48</text>
+    <text x="560" y="60">Bharuch</text>
+    <text x="620" y="260">Ankleshwar</text>
+  </g>
+  <g>
+    <circle cx="400" cy="225" r="16" fill="#0d9488" opacity="0.15"/>
+    <circle cx="400" cy="225" r="10" fill="#0d9488" opacity="0.25"/>
+    <path d="M400 208c-9 0-16 7.4-16 16.4 0 9.2 16 22.6 16 22.6s16-13.4 16-22.6c0-9-7-16.4-16-16.4z" fill="url(#pin)" stroke="#fff" stroke-width="2"/>
+    <circle cx="400" cy="224" r="5" fill="#fff"/>
+  </g>
+  <g>
+    <rect x="292" y="280" width="216" height="56" rx="10" fill="#0f172a"/>
+    <text x="314" y="305" fill="#ffffff" font-family="Inter, sans-serif" font-size="13" font-weight="600">ALSC Private Limited</text>
+    <text x="314" y="324" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Saykha GIDC, Bharuch, Gujarat</text>
+  </g>
+  <text x="28" y="440" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11" font-style="italic">Map placeholder — replace with embedded map (Google Maps / Mapbox)</text>
+</svg>

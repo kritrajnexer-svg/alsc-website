@@ -15,32 +15,34 @@ const socialIcons: Record<string, React.ReactNode> = {
 
 export default function Footer() {
   return (
-    <footer className="bg-navy-900 text-white" role="contentinfo">
+    <footer className="bg-primary text-on-primary" role="contentinfo">
       {/* Main footer */}
-      <div className="container-wide pt-20 pb-12">
-        <div className="grid grid-cols-1 lg:grid-cols-6 gap-12 lg:gap-8 mb-16">
+      <div className="container-wide py-lg">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-md mb-lg">
           {/* Brand column */}
-          <div className="lg:col-span-2">
-            <Link href="/" className="flex items-center gap-3 mb-5 group">
-              <div className="w-11 h-11 bg-brand-teal rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                <span className="text-white font-display font-bold text-lg">A</span>
+          <div className="md:col-span-1">
+            <Link href="/" className="flex items-center gap-3 mb-4 group">
+              <div className="w-10 h-10 bg-primary-container border border-white/10 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+                <span className="text-secondary-fixed font-display font-bold text-lg">A</span>
               </div>
               <div>
                 <span className="font-display font-bold text-lg text-white block leading-tight">ALSC</span>
-                <span className="text-[0.625rem] text-navy-400 tracking-widest uppercase">Private Limited</span>
+                <span className="text-[0.625rem] text-primary-fixed-dim tracking-widest uppercase font-mono">
+                  Private Limited
+                </span>
               </div>
             </Link>
-            <p className="text-navy-400 text-body-sm leading-relaxed mb-6 max-w-sm">
-              Precision specialty chemical manufacturing based in Saykha GIDC, Gujarat. 
-              Delivering quality solutions to industries worldwide.
+            <p className="text-primary-fixed-dim text-body-sm leading-relaxed mb-4 max-w-sm">
+              {SITE.tagline} — precision specialty chemical manufacturing at Saykha GIDC,
+              Gujarat, delivered to industries worldwide.
             </p>
-            <div className="flex gap-3">
+            <div className="flex gap-sm">
               {Object.entries(SOCIAL_LINKS).map(([platform, url]) => (
                 <a
                   key={platform}
                   href={url}
                   aria-label={platform}
-                  className="w-9 h-9 rounded-lg bg-navy-700/50 hover:bg-brand-teal flex items-center justify-center transition-all duration-300 text-navy-400 hover:text-white"
+                  className="w-9 h-9 border border-white/10 hover:border-secondary-fixed flex items-center justify-center transition-all duration-300 text-primary-fixed-dim hover:text-secondary-fixed"
                 >
                   {socialIcons[platform] || <span className="text-xs font-bold">{platform[0].toUpperCase()}</span>}
                 </a>
@@ -50,16 +52,16 @@ export default function Footer() {
 
           {/* Link columns */}
           {Object.entries(FOOTER_LINKS).map(([section, links]) => (
-            <div key={section} className="lg:col-span-1">
-              <h3 className="font-display font-semibold text-sm text-white tracking-wider uppercase mb-5">
+            <div key={section} className="md:col-span-1">
+              <h3 className="label-caps text-secondary-fixed mb-4 border-b border-white/10 pb-2">
                 {section}
               </h3>
-              <ul className="space-y-3">
+              <ul className="space-y-sm">
                 {links.map((link) => (
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-navy-400 text-body-sm hover:text-brand-teal transition-colors duration-200"
+                      className="text-primary-fixed-dim text-body-sm hover:text-secondary-fixed transition-colors duration-200"
                     >
                       {link.label}
                     </Link>
@@ -70,34 +72,23 @@ export default function Footer() {
           ))}
 
           {/* Contact column */}
-          <div className="lg:col-span-1">
-            <h3 className="font-display font-semibold text-sm text-white tracking-wider uppercase mb-5">
+          <div className="md:col-span-1">
+            <h3 className="label-caps text-secondary-fixed mb-4 border-b border-white/10 pb-2">
               Contact
             </h3>
-            <ul className="space-y-4">
+            <ul className="space-y-3">
               <li>
-                <a href={`tel:${SITE.phone}`} className="text-navy-400 text-body-sm hover:text-brand-teal transition-colors block">
+                <a href={`tel:${SITE.phone}`} className="text-primary-fixed-dim text-body-sm hover:text-secondary-fixed transition-colors block">
                   {SITE.phone}
                 </a>
               </li>
               <li>
-                <a href={`mailto:${SITE.email}`} className="text-navy-400 text-body-sm hover:text-brand-teal transition-colors block">
+                <a href={`mailto:${SITE.email}`} className="text-primary-fixed-dim text-body-sm hover:text-secondary-fixed transition-colors block">
                   {SITE.email}
                 </a>
               </li>
               <li>
-                <span className="text-navy-400 text-body-sm block">{SITE.address}</span>
-              </li>
-              <li>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 text-brand-teal text-sm font-semibold hover:text-teal-400 transition-colors"
-                >
-                  Get Directions
-                  <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                  </svg>
-                </Link>
+                <span className="text-primary-fixed-dim text-body-sm block">{SITE.address}</span>
               </li>
             </ul>
           </div>
@@ -105,21 +96,14 @@ export default function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-navy-700/50">
-        <div className="container-wide py-6 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-navy-500 text-body-xs">
+      <div className="border-t border-white/10">
+        <div className="container-wide py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="text-primary-fixed-dim text-body-xs font-mono">
             &copy; {new Date().getFullYear()} {SITE.name}. All rights reserved.
           </p>
-          <div className="flex gap-6">
-            <Link href="/" className="text-navy-500 text-body-xs hover:text-navy-300 transition-colors">
-              Privacy Policy
-            </Link>
-            <Link href="/" className="text-navy-500 text-body-xs hover:text-navy-300 transition-colors">
-              Terms of Service
-            </Link>
-            <Link href="/" className="text-navy-500 text-body-xs hover:text-navy-300 transition-colors">
-              Cookie Policy
-            </Link>
+          <div className="flex items-center gap-2 text-primary-fixed-dim font-mono text-[0.625rem]">
+            <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
+            SYSTEM_ONLINE // SECURE_ACCESS
           </div>
         </div>
       </div>

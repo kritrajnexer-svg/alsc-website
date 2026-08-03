@@ -89,7 +89,7 @@ export default function InfrastructurePage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Walk the Plant</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Walk the Plant</span>
               <h2 id="gallery-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Inside the Plant
               </h2>
@@ -126,7 +126,7 @@ export default function InfrastructurePage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Infrastructure</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Infrastructure</span>
               <h2 id="features-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Where Precision Lives
               </h2>
@@ -139,7 +139,7 @@ export default function InfrastructurePage() {
             {FEATURES.map((item, i) => (
               <Reveal key={i} delay={(i % 3) * 100}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                  <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
                     {item.icon}
                   </div>
                   <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>

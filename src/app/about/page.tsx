@@ -89,7 +89,7 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <Reveal direction="left">
               <div>
-                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Mission</span>
+                <span className="label-caps text-secondary uppercase mb-3 block">Our Mission</span>
                 <h2 id="mission-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Chemistry with Character
                 </h2>
@@ -105,7 +105,7 @@ export default function AboutPage() {
               {VALUES.map((val, i) => (
                 <Reveal key={i} direction="right" delay={i * 80}>
                   <div className="flex gap-4 group">
-                    <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0 text-brand-teal group-hover:bg-brand-teal group-hover:text-white transition-all duration-300">
+                    <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center flex-shrink-0 text-brand-teal group-hover:bg-brand-teal group-hover:text-white transition-all duration-300">
                       {val.icon}
                     </div>
                     <div>
@@ -124,7 +124,7 @@ export default function AboutPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Why Choose ALSC</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Why Choose ALSC</span>
               <h2 id="why-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 The Difference Is in the Details
               </h2>
@@ -156,7 +156,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal direction="right" delay={100}>
               <div>
-                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Facility</span>
+                <span className="label-caps text-secondary uppercase mb-3 block">Our Facility</span>
                 <h2 className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Manufacturing at Saykha GIDC
                 </h2>

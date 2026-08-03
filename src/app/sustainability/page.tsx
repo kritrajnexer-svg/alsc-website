@@ -80,7 +80,7 @@ export default function SustainabilityPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <Reveal direction="left">
               <div>
-                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Approach</span>
+                <span className="label-caps text-secondary uppercase mb-3 block">Our Approach</span>
                 <h2 id="principles-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Clean Chemistry, Clear Conscience
                 </h2>
@@ -96,7 +96,7 @@ export default function SustainabilityPage() {
               {APPROACH_ITEMS.slice(0, 4).map((item, i) => (
                 <Reveal key={i} direction="right" delay={i * 100}>
                   <div className="p-5 bg-navy-50 rounded-xl hover:shadow-card-hover transition-shadow duration-300 h-full">
-                    <div className="w-10 h-10 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-3 text-brand-teal">
+                    <div className="w-10 h-10 bg-secondary-container rounded-xl flex items-center justify-center mb-3 text-brand-teal">
                       {item.icon}
                     </div>
                     <h3 className="font-display font-semibold text-body-sm text-navy-900 mb-1">{item.title}</h3>
@@ -111,7 +111,7 @@ export default function SustainabilityPage() {
             {APPROACH_ITEMS.slice(4).map((item, i) => (
               <Reveal key={i} delay={(i % 3) * 100}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                  <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
                     {item.icon}
                   </div>
                   <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
@@ -127,7 +127,7 @@ export default function SustainabilityPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Future Goals</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Future Goals</span>
               <h2 id="goals-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 The 2030 Roadmap
               </h2>
@@ -141,7 +141,7 @@ export default function SustainabilityPage() {
               <Reveal key={i} delay={(i % 3) * 100}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
                   <div className="flex items-start gap-4">
-                    <span className="w-10 h-10 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-body-sm flex-shrink-0 shadow-md shadow-brand-teal/20" aria-hidden="true">
+                    <span className="w-10 h-10 bg-secondary text-white rounded-full flex items-center justify-center font-display font-bold text-body-sm flex-shrink-0 shadow-md shadow-secondary/20" aria-hidden="true">
                       {goal.number}
                     </span>
                     <div>

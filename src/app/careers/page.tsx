@@ -69,7 +69,7 @@ export default function CareersPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Current Openings</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Current Openings</span>
               <h2 id="open-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Do Work That Makes a Difference — Literally
               </h2>
@@ -84,7 +84,7 @@ export default function CareersPage() {
               <Reveal key={i} delay={i * 80}>
                 <div className="glass-card p-5 hover:shadow-card-hover transition-all duration-300 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0 text-brand-teal">
+                    <div className="w-10 h-10 bg-secondary-container rounded-xl flex items-center justify-center flex-shrink-0 text-brand-teal">
                       <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0M12 12.75h.008v.008H12v-.008z" />
                       </svg>
@@ -96,8 +96,8 @@ export default function CareersPage() {
                     </div>
                   </div>
                   <div className="flex items-center gap-4 sm:flex-shrink-0">
-                    <span className="text-body-xs bg-brand-teal/10 text-brand-teal px-3 py-1 rounded-full font-semibold">{job.type}</span>
-                    <button className="inline-flex items-center gap-1 text-body-sm font-semibold text-brand-teal hover:text-teal-600 transition-colors">
+                    <span className="text-body-xs bg-secondary-container text-secondary px-3 py-1 rounded-full font-semibold">{job.type}</span>
+                    <button className="inline-flex items-center gap-1 text-body-sm font-semibold text-secondary hover:text-teal-600 transition-colors">
                       Apply
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -115,7 +115,7 @@ export default function CareersPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Benefits</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Benefits</span>
               <h2 id="benefits-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Work That Pays Back
               </h2>
@@ -128,7 +128,7 @@ export default function CareersPage() {
             {BENEFITS.map((benefit, i) => (
               <Reveal key={i} delay={i * 80}>
                 <div className="glass-card p-6 text-center hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <div className="w-14 h-14 mx-auto bg-brand-teal/10 rounded-2xl flex items-center justify-center mb-4 text-brand-teal">
+                  <div className="w-14 h-14 mx-auto bg-secondary-container rounded-2xl flex items-center justify-center mb-4 text-brand-teal">
                     {benefit.icon}
                   </div>
                   <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{benefit.title}</h3>
@@ -144,7 +144,7 @@ export default function CareersPage() {
         <div className="container-wide text-center">
           <Reveal direction="zoom">
             <div className="max-w-xl mx-auto">
-              <div className="w-16 h-16 bg-brand-teal/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
+              <div className="w-16 h-16 bg-secondary-container rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
                 <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
                 </svg>
@@ -157,7 +157,7 @@ export default function CareersPage() {
               </p>
               <Link
                 href="/contact"
-                className="btn-primary shadow-lg shadow-brand-teal/20"
+                className="btn-primary shadow-lg shadow-secondary/20"
               >
                 Contact HR
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

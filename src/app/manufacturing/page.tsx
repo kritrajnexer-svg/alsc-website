@@ -64,7 +64,7 @@ export default function ManufacturingPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-16">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Production Process</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Production Process</span>
               <h2 id="process-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Six Steps. Zero Shortcuts.
               </h2>
@@ -85,12 +85,12 @@ export default function ManufacturingPage() {
                       <div className="lg:hidden absolute top-12 left-1/2 w-0.5 h-[calc(100%+1.5rem)] bg-navy-200 -translate-x-1/2" aria-hidden="true" />
                     )}
                     <div className="glass-card p-6 text-center h-full w-full hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 relative z-10">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-lg shadow-lg shadow-brand-teal/20" aria-hidden="true">
+                      <div className="w-12 h-12 mx-auto mb-4 bg-secondary text-white rounded-full flex items-center justify-center font-display font-bold text-lg shadow-lg shadow-secondary/20" aria-hidden="true">
                         {step.step}
                       </div>
                       <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{step.title}</h3>
                       <p className="text-body-sm text-navy-500 mb-3">{step.description}</p>
-                      <span className="inline-block text-body-xs font-semibold text-brand-teal bg-brand-teal/10 px-3 py-1 rounded-full">
+                      <span className="inline-block text-body-xs font-semibold text-secondary bg-secondary-container px-3 py-1 rounded-full">
                         {step.duration}
                       </span>
                     </div>
@@ -106,7 +106,7 @@ export default function ManufacturingPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Capabilities</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Our Capabilities</span>
               <h2 id="capabilities-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Engineered to Scale
               </h2>
@@ -119,7 +119,7 @@ export default function ManufacturingPage() {
             {CAPABILITIES.map((cap, i) => (
               <Reveal key={i} delay={i * 80}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                  <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
                     {CAPABILITY_ICONS[cap.icon] || (
                       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12a7.5 7.5 0 1115 0 7.5 7.5 0 01-15 0z" />
@@ -140,7 +140,7 @@ export default function ManufacturingPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <Reveal direction="left">
               <div>
-                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Facility</span>
+                <span className="label-caps text-secondary uppercase mb-3 block">Facility</span>
                 <h2 id="facility-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   One Plant. Every Stage of Scale.
                 </h2>

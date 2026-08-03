@@ -55,7 +55,7 @@ export default function IndustriesPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="text-label-sm text-brand-teal uppercase mb-3 block">Where We Work</span>
+              <span className="label-caps text-secondary uppercase mb-3 block">Where We Work</span>
               <h2 id="grid-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Every Industry Has Its Chemistry
               </h2>
@@ -111,7 +111,7 @@ export default function IndustriesPage() {
         <div className="container-wide text-center">
           <Reveal direction="zoom">
             <div className="max-w-xl mx-auto">
-              <div className="w-16 h-16 bg-brand-teal/10 rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
+              <div className="w-16 h-16 bg-secondary-container rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
                 <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
                 </svg>
@@ -124,7 +124,7 @@ export default function IndustriesPage() {
               </p>
               <Link
                 href="/contact"
-                className="btn-primary shadow-lg shadow-brand-teal/20"
+                className="btn-primary shadow-lg shadow-secondary/20"
               >
                 Speak with Our Team
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

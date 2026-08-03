@@ -86,7 +86,7 @@ export default function QualityPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
             <Reveal direction="left">
               <div>
-                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Our Commitment</span>
+                <span className="label-caps text-secondary uppercase mb-3 block">Our Commitment</span>
                 <h2 id="commitment-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Spec Is Non-Negotiable
                 </h2>
@@ -126,7 +126,7 @@ export default function QualityPage() {
           <div className="mb-20">
             <Reveal>
               <div className="text-center mb-12">
-                <span className="text-label-sm text-brand-teal uppercase mb-3 block">QC Process</span>
+                <span className="label-caps text-secondary uppercase mb-3 block">QC Process</span>
                 <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                   Five Gates. No Exceptions.
                 </h3>
@@ -139,7 +139,7 @@ export default function QualityPage() {
               {QUALITY_STEPS.map((step, i) => (
                 <Reveal key={i} direction="left" delay={i * 80}>
                   <div className="relative pl-14">
-                    <div className="absolute left-0 top-0 w-10 h-10 bg-brand-teal text-white rounded-full flex items-center justify-center font-display font-bold text-sm shadow-lg shadow-brand-teal/20">
+                    <div className="absolute left-0 top-0 w-10 h-10 bg-secondary text-white rounded-full flex items-center justify-center font-display font-bold text-sm shadow-lg shadow-secondary/20">
                       {i + 1}
                     </div>
                     {i < QUALITY_STEPS.length - 1 && (
@@ -159,7 +159,7 @@ export default function QualityPage() {
           <div className="mb-20">
             <Reveal>
               <div className="text-center mb-12">
-                <span className="text-label-sm text-brand-teal uppercase mb-3 block">Testing Capabilities</span>
+                <span className="label-caps text-secondary uppercase mb-3 block">Testing Capabilities</span>
                 <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                   Instruments That Don't Guess
                 </h3>
@@ -172,7 +172,7 @@ export default function QualityPage() {
               {TESTING_CAPABILITIES.map((item, i) => (
                 <Reveal key={i} delay={(i % 3) * 100}>
                   <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                    <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                    <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
                       {item.icon}
                     </div>
                     <h4 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h4>
@@ -187,7 +187,7 @@ export default function QualityPage() {
           <Reveal direction="zoom">
             <div className="glass-card p-8 lg:p-12">
               <div className="text-center mb-10">
-                <div className="w-16 h-16 bg-brand-teal/10 rounded-2xl flex items-center justify-center mx-auto mb-5 text-brand-teal">
+                <div className="w-16 h-16 bg-secondary-container rounded-2xl flex items-center justify-center mx-auto mb-5 text-brand-teal">
                   <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                   </svg>

@@ -9,7 +9,12 @@ export const metadata = {
   description: "Get in touch with ALSC Private Limited for inquiries, quotes, and partnerships.",
 };
 
-export default function ContactPage() {
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ product?: string }>;
+}) {
+  const { product } = await searchParams;
   return (
     <main>
       <PageHero
@@ -26,7 +31,7 @@ export default function ContactPage() {
                 <h2 id="form-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Let&apos;s Talk Chemistry
                 </h2>
-                <ContactForm />
+                <ContactForm productId={product} />
               </div>
             </Reveal>
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { PRODUCTS } from "@/data/products";
 
 const inputClass =
   "w-full bg-surface-container-low border border-outline-variant rounded px-sm py-xs text-body-sm text-on-surface focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-all duration-200";
@@ -16,7 +17,8 @@ const VALID_FIELDS: Array<keyof FormErrors> = ["firstName", "lastName", "email",
 
 const VALID_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export default function ContactForm() {
+export default function ContactForm({ productId }: { productId?: string }) {
+  const product = productId ? PRODUCTS.find((p) => p.id === productId) : undefined;
   const [status, setStatus] = useState<"idle" | "submitting" | "success">("idle");
   const [errors, setErrors] = useState<FormErrors>({});
   const [touched, setTouched] = useState<Record<string, boolean>>({});
@@ -170,7 +172,7 @@ export default function ContactForm() {
         <label htmlFor="interest" className={labelClass}>
           Service Interest
         </label>
-        <select id="interest" name="interest" className={inputClass}>
+        <select id="interest" name="interest" className={inputClass} defaultValue={product ? "product-info" : ""}>
           <option value="">Select a product or service</option>
           <option value="product-info">Product Information</option>
           <option value="custom-synthesis">Custom Synthesis</option>
@@ -183,11 +185,22 @@ export default function ContactForm() {
         <label htmlFor="message" className={labelClass}>
           Project Specifications / Inquiry <span className="text-error">*</span>
         </label>
+        {product && (
+          <p className="text-body-xs text-secondary flex items-center gap-xs bg-secondary-container/30 border border-secondary/20 px-sm py-xs">
+            <span className="material-symbols-outlined text-sm">inventory_2</span>
+            Inquiry targeted at {product.name} (BATCH: {product.code})
+          </p>
+        )}
         <textarea
           id="message"
           name="message"
           rows={5}
           required
+          defaultValue={
+            product
+              ? `Pricing and technical inquiry for ${product.name} (BATCH: ${product.code}).`
+              : ""
+          }
           className={`${errors.message && touched.message ? inputErrorClass : inputClass} resize-none`}
           placeholder="Describe your formulation requirements, batch volumes, or testing needs..."
           aria-invalid={Boolean(errors.message)}

@@ -55,10 +55,10 @@ export default function IndustriesPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <h2 id="grid-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="grid-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 Every Industry Has Its Chemistry
               </h2>
-              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                 Pharma needs purity. Textiles need consistency. Oil and gas needs toughness. One plant delivers all of it — because every batch is made to the specification that matters most: yours.
               </p>
             </div>
@@ -70,7 +70,7 @@ export default function IndustriesPage() {
                 <div
                   className="group glass-card overflow-hidden hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full"
                 >
-                  <div className="aspect-video bg-navy-100 overflow-hidden relative">
+                  <div className="aspect-video bg-surface-container overflow-hidden relative">
                     <img
                       src={industry.image}
                       alt={industry.name}
@@ -79,19 +79,19 @@ export default function IndustriesPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-navy-900/70 to-transparent" />
                     <div className="absolute bottom-4 left-4 right-4 flex items-center gap-3">
-                      <div className="w-10 h-10 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                      <div className="w-10 h-10 bg-white/10 backdrop-blur-sm rounded flex items-center justify-center text-white flex-shrink-0">
                         {INDUSTRY_ICONS[industry.icon]}
                       </div>
                       <h3 className="font-display font-bold text-display-sm text-white">{industry.name}</h3>
                     </div>
                   </div>
                   <div className="p-6">
-                    <p className="text-body-sm text-navy-500 mb-4">{industry.description}</p>
-                    <span className="text-body-xs font-semibold text-navy-400 uppercase tracking-wider">Solutions</span>
+                    <p className="text-body-sm text-on-surface-variant mb-4">{industry.description}</p>
+                    <span className="text-body-xs font-semibold text-on-surface-variant uppercase tracking-wider">Solutions</span>
                     <ul className="mt-3 space-y-2">
                       {industry.solutions.map((solution, i) => (
-                        <li key={i} className="flex items-center gap-2 text-body-sm text-navy-600">
-                          <svg className="w-4 h-4 text-brand-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <li key={i} className="flex items-center gap-2 text-body-sm text-on-surface">
+                          <svg className="w-4 h-4 text-secondary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                           </svg>
                           {solution}
@@ -106,19 +106,19 @@ export default function IndustriesPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-navy-50" aria-labelledby="not-found-heading">
+      <section className="section-padding bg-surface-container-low" aria-labelledby="not-found-heading">
         <div className="container-wide text-center">
           <Reveal direction="zoom">
             <div className="max-w-xl mx-auto">
-              <div className="w-16 h-16 bg-secondary-container rounded-2xl flex items-center justify-center mx-auto mb-6 text-brand-teal">
+              <div className="w-16 h-16 bg-secondary-container rounded flex items-center justify-center mx-auto mb-6 text-secondary">
                 <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
                 </svg>
               </div>
-              <h2 id="not-found-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="not-found-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 Your Industry Isn't Listed?
               </h2>
-              <p className="text-body-lg text-navy-500 mb-8">
+              <p className="text-body-lg text-on-surface-variant mb-8">
                 Neither were our last few. We develop custom formulations and specialty blends for niche applications all the time — send us your spec, and if the chemistry exists, we'll find the route.
               </p>
               <Link

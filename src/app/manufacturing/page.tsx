@@ -64,10 +64,10 @@ export default function ManufacturingPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-16">
-              <h2 id="process-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="process-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 Six Steps. Zero Shortcuts.
               </h2>
-              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                 Every batch travels the same disciplined route — from dock to dispatch — with quality gates that don't bend.
               </p>
             </div>
@@ -81,14 +81,14 @@ export default function ManufacturingPage() {
                 <Reveal key={index} delay={index * 100}>
                   <div className="relative flex flex-col items-center h-full">
                     {index < MANUFACTURING_STEPS.length - 1 && (
-                      <div className="lg:hidden absolute top-12 left-1/2 w-0.5 h-[calc(100%+1.5rem)] bg-navy-200 -translate-x-1/2" aria-hidden="true" />
+                      <div className="lg:hidden absolute top-12 left-1/2 w-0.5 h-[calc(100%+1.5rem)] bg-surface-container-high -translate-x-1/2" aria-hidden="true" />
                     )}
                     <div className="glass-card p-6 text-center h-full w-full hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 relative z-10">
                       <div className="w-12 h-12 mx-auto mb-4 bg-secondary text-white rounded-full flex items-center justify-center font-display font-bold text-lg shadow-lg shadow-secondary/20" aria-hidden="true">
                         {step.step}
                       </div>
-                      <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{step.title}</h3>
-                      <p className="text-body-sm text-navy-500 mb-3">{step.description}</p>
+                      <h3 className="font-display font-semibold text-body-base text-primary mb-2">{step.title}</h3>
+                      <p className="text-body-sm text-on-surface-variant mb-3">{step.description}</p>
                       <span className="inline-block text-body-xs font-semibold text-secondary bg-secondary-container px-3 py-1 rounded-full">
                         {step.duration}
                       </span>
@@ -101,14 +101,14 @@ export default function ManufacturingPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-navy-50" aria-labelledby="capabilities-heading">
+      <section className="section-padding bg-surface-container-low" aria-labelledby="capabilities-heading">
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <h2 id="capabilities-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="capabilities-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 Engineered to Scale
               </h2>
-              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                 Lab-scale feasibility, pilot optimization, and metric-ton production under one roof — so your molecule never has to change partners mid-journey.
               </p>
             </div>
@@ -117,15 +117,15 @@ export default function ManufacturingPage() {
             {CAPABILITIES.map((cap, i) => (
               <Reveal key={i} delay={i * 80}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                  <div className="w-12 h-12 bg-secondary-container rounded flex items-center justify-center mb-4 text-secondary">
                     {CAPABILITY_ICONS[cap.icon] || (
                       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12a7.5 7.5 0 1115 0 7.5 7.5 0 01-15 0z" />
                       </svg>
                     )}
                   </div>
-                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{cap.title}</h3>
-                  <p className="text-body-sm text-navy-500">{cap.description}</p>
+                  <h3 className="font-display font-semibold text-body-base text-primary mb-2">{cap.title}</h3>
+                  <p className="text-body-sm text-on-surface-variant">{cap.description}</p>
                 </div>
               </Reveal>
             ))}
@@ -138,17 +138,17 @@ export default function ManufacturingPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <Reveal direction="left">
               <div>
-                <h2 id="facility-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                <h2 id="facility-heading" className="font-display text-display-lg text-primary mb-6 text-balance">
                   One Plant. Every Stage of Scale.
                 </h2>
-                <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                <p className="text-body-lg text-on-surface leading-relaxed mb-6">
                   At Saykha GIDC, Gujarat, our production blocks run jacketed stainless steel (SS 316) and glass-lined reactors, fractional distillation columns, solvent recovery systems, and a fully equipped QC laboratory. Each block operates on independent utilities and dedicated process control — so concurrent multi-product campaigns stay clean, contained, and on schedule.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {FACILITY_FEATURES.map((feature, i) => (
                     <Reveal key={i} delay={i * 60}>
-                      <div className="flex items-center gap-3 text-body-sm text-navy-600">
-                        <svg className="w-5 h-5 text-brand-teal flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                      <div className="flex items-center gap-3 text-body-sm text-on-surface">
+                        <svg className="w-5 h-5 text-secondary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                         </svg>
                         {feature}
@@ -159,7 +159,7 @@ export default function ManufacturingPage() {
               </div>
             </Reveal>
             <Reveal direction="right" delay={100}>
-              <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
+              <div className="aspect-video bg-surface-container rounded overflow-hidden shadow-card-hover">
                 <img src={IMAGES.facility} alt="ALSC manufacturing facility" className="w-full h-full object-cover" loading="lazy" />
               </div>
             </Reveal>

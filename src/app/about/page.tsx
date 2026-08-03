@@ -89,13 +89,13 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <Reveal direction="left">
               <div>
-                <h2 id="mission-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                <h2 id="mission-heading" className="font-display text-display-lg text-primary mb-6 text-balance">
                   Chemistry with Character
                 </h2>
-                <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                <p className="text-body-lg text-on-surface leading-relaxed mb-6">
                   To put molecules to work for human progress — cleanly, safely, and on spec — so the industries that heal, feed, build, and protect can trust the chemistry underneath their products.
                 </p>
-                <p className="text-body-base text-navy-500 leading-relaxed">
+                <p className="text-body-base text-on-surface-variant leading-relaxed">
                   ALSC Private Limited brings together advanced chemical processing infrastructure, rigorous quality systems, and deep technical expertise. Every batch undergoes comprehensive analytical testing by GC, HPLC, FTIR, and Karl Fischer methods before release. Our commitment to precision drives everything from raw material qualification to finished product dispatch.
                 </p>
               </div>
@@ -104,12 +104,12 @@ export default function AboutPage() {
               {VALUES.map((val, i) => (
                 <Reveal key={i} direction="right" delay={i * 80}>
                   <div className="flex gap-4 group">
-                    <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center flex-shrink-0 text-brand-teal group-hover:bg-brand-teal group-hover:text-white transition-all duration-300">
+                    <div className="w-12 h-12 bg-secondary-container rounded flex items-center justify-center flex-shrink-0 text-secondary group-hover:bg-secondary group-hover:text-white transition-all duration-300">
                       {val.icon}
                     </div>
                     <div>
-                      <h3 className="font-display font-semibold text-navy-900 mb-1">{val.title}</h3>
-                      <p className="text-body-sm text-navy-500">{val.description}</p>
+                      <h3 className="font-display font-semibold text-primary mb-1">{val.title}</h3>
+                      <p className="text-body-sm text-on-surface-variant">{val.description}</p>
                     </div>
                   </div>
                 </Reveal>
@@ -119,14 +119,14 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-navy-50" aria-labelledby="why-heading">
+      <section className="section-padding bg-surface-container-low" aria-labelledby="why-heading">
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <h2 id="why-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="why-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 The Difference Is in the Details
               </h2>
-              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                 We measure ourselves the way you'll measure us — in yield, in purity, in on-time dispatches, and in chemistry that performs the first time.
               </p>
             </div>
@@ -135,8 +135,8 @@ export default function AboutPage() {
             {WHY_CHOOSE.map((item, i) => (
               <Reveal key={i} delay={i * 80}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
-                  <p className="text-body-sm text-navy-500">{item.description}</p>
+                  <h3 className="font-display font-semibold text-body-base text-primary mb-2">{item.title}</h3>
+                  <p className="text-body-sm text-on-surface-variant">{item.description}</p>
                 </div>
               </Reveal>
             ))}
@@ -148,29 +148,29 @@ export default function AboutPage() {
         <div className="container-wide">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <Reveal direction="left">
-              <div className="aspect-video lg:aspect-auto lg:h-full bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
+              <div className="aspect-video lg:aspect-auto lg:h-full bg-surface-container rounded overflow-hidden shadow-card-hover">
                 <img src={IMAGES.facility} alt="ALSC facility at Saykha GIDC" className="w-full h-full object-cover" loading="lazy" />
               </div>
             </Reveal>
             <Reveal direction="right" delay={100}>
               <div>
-                <h2 className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                <h2 className="font-display text-display-lg text-primary mb-6 text-balance">
                   Manufacturing at Saykha GIDC
                 </h2>
-                <p className="text-body-base text-navy-600 leading-relaxed mb-6">
+                <p className="text-body-base text-on-surface leading-relaxed mb-6">
                   Our facility spans dedicated production blocks for organic solvents, polymer resins, surfactants, and specialty intermediates. Each block runs on its own utility connections, process control systems, and safety infrastructure — so parallel campaigns never cross paths, and your product never sees contamination.
                 </p>
                 <div className="grid grid-cols-2 gap-4">
                   <Reveal delay={150}>
                     <div className="glass-card p-4 text-center">
-                      <p className="font-display font-bold text-2xl text-brand-teal">500&ndash;10,000 L</p>
-                      <p className="text-body-xs text-navy-500">Reactor Capacity Range</p>
+                      <p className="font-display font-bold text-2xl text-secondary">500&ndash;10,000 L</p>
+                      <p className="text-body-xs text-on-surface-variant">Reactor Capacity Range</p>
                     </div>
                   </Reveal>
                   <Reveal delay={250}>
                     <div className="glass-card p-4 text-center">
-                      <p className="font-display font-bold text-2xl text-brand-teal">&minus;10 to 200&deg;C</p>
-                      <p className="text-body-xs text-navy-500">Operating Temperature Range</p>
+                      <p className="font-display font-bold text-2xl text-secondary">&minus;10 to 200&deg;C</p>
+                      <p className="text-body-xs text-on-surface-variant">Operating Temperature Range</p>
                     </div>
                   </Reveal>
                 </div>

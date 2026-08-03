@@ -86,10 +86,10 @@ export default function QualityPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
             <Reveal direction="left">
               <div>
-                <h2 id="commitment-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                <h2 id="commitment-heading" className="font-display text-display-lg text-primary mb-6 text-balance">
                   Spec Is Non-Negotiable
                 </h2>
-                <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                <p className="text-body-lg text-on-surface leading-relaxed mb-6">
                   Quality isn't a department at ALSC — it's the operating system. From the first drum of raw material to the final dispatched pallet, every step is checked against validated analytical methods and instruments calibrated to national standards.
                 </p>
                 <div className="space-y-3">
@@ -102,12 +102,12 @@ export default function QualityPage() {
                   ].map((item, i) => (
                     <Reveal key={i} delay={i * 60}>
                       <div className="flex items-center gap-3">
-                        <div className="w-6 h-6 bg-brand-teal rounded-full flex items-center justify-center flex-shrink-0">
+                        <div className="w-6 h-6 bg-secondary rounded-full flex items-center justify-center flex-shrink-0">
                           <svg className="w-3.5 h-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                           </svg>
                         </div>
-                        <span className="text-body-sm text-navy-600">{item}</span>
+                        <span className="text-body-sm text-on-surface">{item}</span>
                       </div>
                     </Reveal>
                   ))}
@@ -115,7 +115,7 @@ export default function QualityPage() {
               </div>
             </Reveal>
             <Reveal direction="right" delay={100}>
-              <div className="aspect-video bg-navy-100 rounded-2xl overflow-hidden shadow-card-hover">
+              <div className="aspect-video bg-surface-container rounded overflow-hidden shadow-card-hover">
                 <img src={IMAGES.lab} alt="Quality control laboratory" className="w-full h-full object-cover" loading="lazy" />
               </div>
             </Reveal>
@@ -125,10 +125,10 @@ export default function QualityPage() {
           <div className="mb-20">
             <Reveal>
               <div className="text-center mb-12">
-                <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                <h3 className="font-display text-display-lg text-primary mb-4 text-balance">
                   Five Gates. No Exceptions.
                 </h3>
-                <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                   Every batch passes five checkpoints — and not one of them is a rubber stamp.
                 </p>
               </div>
@@ -141,11 +141,11 @@ export default function QualityPage() {
                       {i + 1}
                     </div>
                     {i < QUALITY_STEPS.length - 1 && (
-                      <div className="absolute left-[19px] top-10 bottom-0 w-0.5 bg-navy-200" aria-hidden="true" />
+                      <div className="absolute left-[19px] top-10 bottom-0 w-0.5 bg-surface-container-high" aria-hidden="true" />
                     )}
                     <div className="glass-card p-5">
-                      <h4 className="font-display font-semibold text-body-base text-navy-900 mb-1">{step.title}</h4>
-                      <p className="text-body-sm text-navy-500">{step.description}</p>
+                      <h4 className="font-display font-semibold text-body-base text-primary mb-1">{step.title}</h4>
+                      <p className="text-body-sm text-on-surface-variant">{step.description}</p>
                     </div>
                   </div>
                 </Reveal>
@@ -157,10 +157,10 @@ export default function QualityPage() {
           <div className="mb-20">
             <Reveal>
               <div className="text-center mb-12">
-                <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+                <h3 className="font-display text-display-lg text-primary mb-4 text-balance">
                   Instruments That Don't Guess
                 </h3>
-                <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+                <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                   Agilent, Shimadzu, and PerkinElmer instruments running validated methods — with calibration traceable to national standards, so every number on your CoA is one you can take to the bank.
                 </p>
               </div>
@@ -169,11 +169,11 @@ export default function QualityPage() {
               {TESTING_CAPABILITIES.map((item, i) => (
                 <Reveal key={i} delay={(i % 3) * 100}>
                   <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                    <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                    <div className="w-12 h-12 bg-secondary-container rounded flex items-center justify-center mb-4 text-secondary">
                       {item.icon}
                     </div>
-                    <h4 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h4>
-                    <p className="text-body-sm text-navy-500">{item.description}</p>
+                    <h4 className="font-display font-semibold text-body-base text-primary mb-2">{item.title}</h4>
+                    <p className="text-body-sm text-on-surface-variant">{item.description}</p>
                   </div>
                 </Reveal>
               ))}
@@ -184,24 +184,24 @@ export default function QualityPage() {
           <Reveal direction="zoom">
             <div className="glass-card p-8 lg:p-12">
               <div className="text-center mb-10">
-                <div className="w-16 h-16 bg-secondary-container rounded-2xl flex items-center justify-center mx-auto mb-5 text-brand-teal">
+                <div className="w-16 h-16 bg-secondary-container rounded flex items-center justify-center mx-auto mb-5 text-secondary">
                   <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                   </svg>
                 </div>
-                <h3 className="font-display font-bold text-display-md text-navy-900 mb-4">
+                <h3 className="font-display font-bold text-display-md text-primary mb-4">
                   Documentation You Can Stand On
                 </h3>
-                <p className="text-body-lg text-navy-500 max-w-xl mx-auto mb-6">
+                <p className="text-body-lg text-on-surface-variant max-w-xl mx-auto mb-6">
                   Every product ships with a complete quality package — CoA, MSDS, and full batch traceability records. Your auditors will find nothing to doubt.
                 </p>
               </div>
               <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
                 {CERTIFICATES.map((cert, i) => (
                   <Reveal key={i} delay={i * 80}>
-                    <div className="bg-navy-50 rounded-xl p-5 text-center h-full">
-                      <h4 className="font-display font-semibold text-body-sm text-navy-900 mb-1">{cert.label}</h4>
-                      <p className="text-body-xs text-navy-500">{cert.desc}</p>
+                    <div className="bg-surface-container-low rounded p-5 text-center h-full">
+                      <h4 className="font-display font-semibold text-body-sm text-primary mb-1">{cert.label}</h4>
+                      <p className="text-body-xs text-on-surface-variant">{cert.desc}</p>
                     </div>
                   </Reveal>
                 ))}

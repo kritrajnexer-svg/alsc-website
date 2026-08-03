@@ -80,13 +80,13 @@ export default function SustainabilityPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <Reveal direction="left">
               <div>
-                <h2 id="principles-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
+                <h2 id="principles-heading" className="font-display text-display-lg text-primary mb-6 text-balance">
                   Clean Chemistry, Clear Conscience
                 </h2>
-                <p className="text-body-lg text-navy-600 leading-relaxed mb-6">
+                <p className="text-body-lg text-on-surface leading-relaxed mb-6">
                   Sustainability isn't a CSR slide at ALSC — it's the process. We recover solvents targeting 80%+ recycling, run a zero liquid discharge plant, monitor every emissions stream, and track energy and water intensity per batch like the KPIs they are.
                 </p>
-                <p className="text-body-base text-navy-500 leading-relaxed">
+                <p className="text-body-base text-on-surface-variant leading-relaxed">
                   We believe responsible chemistry and commercial success go hand in hand. Our green chemistry program replaces hazardous solvents with safer alternatives, cuts waste at source through process intensification, and develops bio-catalytic routes for key product lines — because the cleanest route is usually the best route.
                 </p>
               </div>
@@ -94,12 +94,12 @@ export default function SustainabilityPage() {
             <div className="grid grid-cols-2 gap-4">
               {APPROACH_ITEMS.slice(0, 4).map((item, i) => (
                 <Reveal key={i} direction="right" delay={i * 100}>
-                  <div className="p-5 bg-navy-50 rounded-xl hover:shadow-card-hover transition-shadow duration-300 h-full">
-                    <div className="w-10 h-10 bg-secondary-container rounded-xl flex items-center justify-center mb-3 text-brand-teal">
+                  <div className="p-5 bg-surface-container-low rounded hover:shadow-card-hover transition-shadow duration-300 h-full">
+                    <div className="w-10 h-10 bg-secondary-container rounded flex items-center justify-center mb-3 text-secondary">
                       {item.icon}
                     </div>
-                    <h3 className="font-display font-semibold text-body-sm text-navy-900 mb-1">{item.title}</h3>
-                    <p className="text-body-xs text-navy-500">{item.description}</p>
+                    <h3 className="font-display font-semibold text-body-sm text-primary mb-1">{item.title}</h3>
+                    <p className="text-body-xs text-on-surface-variant">{item.description}</p>
                   </div>
                 </Reveal>
               ))}
@@ -110,11 +110,11 @@ export default function SustainabilityPage() {
             {APPROACH_ITEMS.slice(4).map((item, i) => (
               <Reveal key={i} delay={(i % 3) * 100}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                  <div className="w-12 h-12 bg-secondary-container rounded flex items-center justify-center mb-4 text-secondary">
                     {item.icon}
                   </div>
-                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
-                  <p className="text-body-sm text-navy-500">{item.description}</p>
+                  <h3 className="font-display font-semibold text-body-base text-primary mb-2">{item.title}</h3>
+                  <p className="text-body-sm text-on-surface-variant">{item.description}</p>
                 </div>
               </Reveal>
             ))}
@@ -122,14 +122,14 @@ export default function SustainabilityPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-navy-50" aria-labelledby="goals-heading">
+      <section className="section-padding bg-surface-container-low" aria-labelledby="goals-heading">
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <h2 id="goals-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="goals-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 The 2030 Roadmap
               </h2>
-              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                 Concrete targets, measured every quarter, reported without spin.
               </p>
             </div>
@@ -143,8 +143,8 @@ export default function SustainabilityPage() {
                       {goal.number}
                     </span>
                     <div>
-                      <h3 className="font-display font-semibold text-body-base text-navy-900 mb-1">{goal.title}</h3>
-                      <p className="text-body-sm text-navy-500">{goal.description}</p>
+                      <h3 className="font-display font-semibold text-body-base text-primary mb-1">{goal.title}</h3>
+                      <p className="text-body-sm text-on-surface-variant">{goal.description}</p>
                     </div>
                   </div>
                 </div>

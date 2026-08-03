@@ -89,10 +89,10 @@ export default function InfrastructurePage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <h2 id="gallery-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="gallery-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 Inside the Plant
               </h2>
-              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                 Reactor floors, QC benches, and control rooms — a look at where your chemistry actually happens.
               </p>
             </div>
@@ -102,7 +102,7 @@ export default function InfrastructurePage() {
             {GALLERY_ITEMS.map((item, i) => (
               <Reveal key={i} delay={(i % 4) * 80} className={item.span}>
                 <div
-                  className="bg-navy-100 rounded-xl overflow-hidden relative group cursor-pointer h-full"
+                  className="bg-surface-container rounded overflow-hidden relative group cursor-pointer h-full"
                 >
                   <img
                     src={item.image}
@@ -121,14 +121,14 @@ export default function InfrastructurePage() {
         </div>
       </section>
 
-      <section className="section-padding bg-navy-50" aria-labelledby="features-heading">
+      <section className="section-padding bg-surface-container-low" aria-labelledby="features-heading">
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <h2 id="features-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
+              <h2 id="features-heading" className="font-display text-display-lg text-primary mb-4 text-balance">
                 Where Precision Lives
               </h2>
-              <p className="text-body-lg text-navy-500 max-w-2xl mx-auto">
+              <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
                 Every square foot at Saykha GIDC exists for one purpose: to make your chemistry at scale, safely, and reproducibly.
               </p>
             </div>
@@ -137,11 +137,11 @@ export default function InfrastructurePage() {
             {FEATURES.map((item, i) => (
               <Reveal key={i} delay={(i % 3) * 100}>
                 <div className="glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-0.5 h-full">
-                  <div className="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center mb-4 text-brand-teal">
+                  <div className="w-12 h-12 bg-secondary-container rounded flex items-center justify-center mb-4 text-secondary">
                     {item.icon}
                   </div>
-                  <h3 className="font-display font-semibold text-body-base text-navy-900 mb-2">{item.title}</h3>
-                  <p className="text-body-sm text-navy-500">{item.description}</p>
+                  <h3 className="font-display font-semibold text-body-base text-primary mb-2">{item.title}</h3>
+                  <p className="text-body-sm text-on-surface-variant">{item.description}</p>
                 </div>
               </Reveal>
             ))}

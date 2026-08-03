@@ -33,10 +33,10 @@ const config: Config = {
         "on-secondary-container": "#136c7d",
         "secondary-fixed": "#a9edff",
         "secondary-fixed-dim": "#87d2e4",
-        outline: "#74777c",
+        outline: "#6d7075",
         "outline-variant": "#c4c6cc",
         error: "#ba1a1a",
-        "safety-orange": "#F97316",
+        "safety-orange": "#C94508",
         navy: {
           50: "#eff4ff",
           100: "#e5eeff",
@@ -66,7 +66,7 @@ const config: Config = {
           "blue-light": "#1b2b3a",
           teal: "#086878",
           "teal-light": "#136c7d",
-          amber: "#F97316",
+          amber: "#C94508",
         },
       },
       fontFamily: {

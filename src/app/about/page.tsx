@@ -89,7 +89,6 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <Reveal direction="left">
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Our Mission</span>
                 <h2 id="mission-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Chemistry with Character
                 </h2>
@@ -124,7 +123,6 @@ export default function AboutPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Why Choose ALSC</span>
               <h2 id="why-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 The Difference Is in the Details
               </h2>
@@ -156,7 +154,6 @@ export default function AboutPage() {
             </Reveal>
             <Reveal direction="right" delay={100}>
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Our Facility</span>
                 <h2 className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Manufacturing at Saykha GIDC
                 </h2>

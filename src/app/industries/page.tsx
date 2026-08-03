@@ -55,7 +55,6 @@ export default function IndustriesPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Where We Work</span>
               <h2 id="grid-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Every Industry Has Its Chemistry
               </h2>

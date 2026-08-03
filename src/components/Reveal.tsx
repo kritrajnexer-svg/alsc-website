@@ -22,6 +22,11 @@ export default function Reveal({ children, className = "", delay = 0, direction 
       return;
     }
 
+    if (!("IntersectionObserver" in window)) {
+      setVisible(true);
+      return;
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -35,7 +40,13 @@ export default function Reveal({ children, className = "", delay = 0, direction 
     );
 
     observer.observe(el);
-    return () => observer.disconnect();
+
+    const fallback = setTimeout(() => setVisible(true), 1500);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(fallback);
+    };
   }, []);
 
   const hiddenStyles: Record<string, string> = {

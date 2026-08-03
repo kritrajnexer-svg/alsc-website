@@ -76,7 +76,6 @@ export default function Home() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-lg">
-              <span className="label-caps text-secondary uppercase mb-3 block">The Proof</span>
               <h2 id="stats-heading" className="font-display text-display-lg text-primary mb-4">
                 Numbers That Mean Something
               </h2>
@@ -101,7 +100,6 @@ export default function Home() {
           <div className="flex flex-col md:flex-row justify-between items-end mb-lg gap-md">
             <Reveal>
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">What We Do</span>
                 <h2 id="expertise-heading" className="font-display text-display-lg text-primary mb-2">
                   Our Expertise
                 </h2>
@@ -209,7 +207,6 @@ export default function Home() {
         <div className="container-wide relative z-10">
           <Reveal>
             <div className="text-center mb-xl">
-              <span className="label-caps text-secondary-fixed uppercase mb-sm block">Why Choose ALSC?</span>
               <h2 id="why-heading" className="font-display text-display-lg text-white mb-sm">
                 Built on Science. Delivered on Trust.
               </h2>
@@ -254,7 +251,6 @@ export default function Home() {
           <Reveal>
             <div className="flex justify-between items-end mb-lg">
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Latest News &amp; Insights</span>
                 <h2 id="news-heading" className="font-display text-display-lg text-primary">
                   From the Lab Floor
                 </h2>
@@ -301,7 +297,6 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-lg items-center">
             <Reveal direction="left">
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Company Profile</span>
                 <h2 id="about-heading" className="font-display text-display-lg text-primary mb-md">
                   Engineered for Precision. Built for Trust.
                 </h2>

@@ -89,7 +89,6 @@ export default function InfrastructurePage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Walk the Plant</span>
               <h2 id="gallery-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Inside the Plant
               </h2>
@@ -126,7 +125,6 @@ export default function InfrastructurePage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Infrastructure</span>
               <h2 id="features-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Where Precision Lives
               </h2>

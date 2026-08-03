@@ -8,6 +8,8 @@ export interface Product {
   code: string;
   cas?: string;
   purity?: string;
+  safety: string[];
+  ph: number;
 }
 
 export const PRODUCT_CATEGORIES = [
@@ -39,6 +41,8 @@ export const PRODUCTS: Product[] = [
     code: "SOL-9012",
     cas: "67-64-1",
     purity: "99.9%",
+    safety: ["ISO 9001:2015", "REACH Compliant"],
+    ph: 7.0,
   },
   {
     id: "alsc-002",
@@ -48,6 +52,8 @@ export const PRODUCTS: Product[] = [
     applications: ["Protective Coatings", "Structural Adhesives", "Composite Materials", "Electronics Encapsulation"],
     image: PRODUCT_IMAGES[1],
     code: "RES-4402",
+    safety: ["ISO 9001:2015"],
+    ph: 8.0,
   },
   {
     id: "alsc-003",
@@ -57,6 +63,8 @@ export const PRODUCTS: Product[] = [
     applications: ["Detergent Formulations", "Industrial Cleaners", "Emulsion Polymerization", "Agrochemical Wetting Agents"],
     image: PRODUCT_IMAGES[2],
     code: "SRF-7718",
+    safety: ["ISO 9001:2015", "REACH Compliant"],
+    ph: 9.5,
   },
   {
     id: "alsc-004",
@@ -67,6 +75,8 @@ export const PRODUCTS: Product[] = [
     image: PRODUCT_IMAGES[3],
     code: "INT-1109",
     purity: "98.5% min",
+    safety: ["ISO 9001:2015", "GMP"],
+    ph: 7.5,
   },
   {
     id: "alsc-005",
@@ -76,6 +86,8 @@ export const PRODUCTS: Product[] = [
     applications: ["Polymer Processing", "Industrial Coatings", "Packaging Materials", "Automotive Components"],
     image: PRODUCT_IMAGES[4],
     code: "ADD-3301",
+    safety: ["ISO 9001:2015"],
+    ph: 7.0,
   },
   {
     id: "alsc-006",
@@ -86,5 +98,7 @@ export const PRODUCTS: Product[] = [
     image: PRODUCT_IMAGES[5],
     code: "SOL-0051",
     cas: "25322-68-3",
+    safety: ["ISO 9001:2015", "REACH Compliant", "GMP"],
+    ph: 6.5,
   },
 ];

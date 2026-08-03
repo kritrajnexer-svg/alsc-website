@@ -80,7 +80,6 @@ export default function SustainabilityPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <Reveal direction="left">
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Our Approach</span>
                 <h2 id="principles-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Clean Chemistry, Clear Conscience
                 </h2>
@@ -127,7 +126,6 @@ export default function SustainabilityPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Future Goals</span>
               <h2 id="goals-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 The 2030 Roadmap
               </h2>

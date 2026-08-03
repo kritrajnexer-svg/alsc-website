@@ -23,7 +23,6 @@ export default function ContactPage() {
           <div className="grid lg:grid-cols-2 gap-12">
             <Reveal direction="left">
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Get in Touch</span>
                 <h2 id="form-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Let&apos;s Talk Chemistry
                 </h2>

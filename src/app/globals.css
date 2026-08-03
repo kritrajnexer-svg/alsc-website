@@ -51,6 +51,15 @@ img {
   }
 }
 
+:focus-visible {
+  outline: 2px solid #086878;
+  outline-offset: 2px;
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus:not(:focus-visible) {
+  outline: none;
+}
+
 @layer components {
   .technical-grid {
     background-image: linear-gradient(rgba(226, 232, 240, 0.5) 1px, transparent 1px),
@@ -87,15 +96,6 @@ img {
     );
   }
 
-  .hero-overlay-light {
-    background: linear-gradient(
-      to right,
-      rgba(5, 22, 37, 0.85) 0%,
-      rgba(5, 22, 37, 0.4) 60%,
-      transparent 100%
-    );
-  }
-
   .glass-card {
     background: #ffffff;
     border: 1px solid #c4c6cc;
@@ -107,14 +107,6 @@ img {
     box-shadow: 0 4px 20px -2px rgba(27, 43, 58, 0.08);
     transform: translateY(-2px);
     border-color: #086878;
-  }
-
-  .glass-card-dark {
-    background: rgba(27, 43, 58, 0.6);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 0.5rem;
   }
 
   .section-padding {
@@ -143,13 +135,13 @@ img {
     text-transform: uppercase;
     line-height: 1.2;
     border-radius: 0.25rem;
-    background: #F97316;
+    background: #C94508;
     color: white;
     transition: all 0.15s ease;
   }
 
   .btn-primary:hover {
-    filter: brightness(1.1);
+    background: #B23E07;
     transform: scale(1.02);
   }
 
@@ -257,17 +249,6 @@ img {
     outline-color: #086878;
   }
 
-  .scroll-reveal {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-  }
-
-  .scroll-reveal.revealed {
-    opacity: 1;
-    transform: translateY(0);
-  }
-
   .marquee {
     display: flex;
     width: max-content;
@@ -297,38 +278,6 @@ img {
     }
     100% {
       transform: scale(1);
-    }
-  }
-
-  .gradient-text-teal {
-    background: linear-gradient(120deg, #086878 0%, #13a8b8 50%, #086878 100%);
-    background-size: 200% auto;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: gradient-shift 6s linear infinite;
-  }
-
-  @keyframes gradient-shift {
-    0% {
-      background-position: 0% center;
-    }
-    100% {
-      background-position: 200% center;
-    }
-  }
-
-  .glow-pulse {
-    animation: glow-pulse 3s ease-in-out infinite;
-  }
-
-  @keyframes glow-pulse {
-    0%,
-    100% {
-      box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.25);
-    }
-    50% {
-      box-shadow: 0 0 24px 6px rgba(249, 115, 22, 0.35);
     }
   }
 }

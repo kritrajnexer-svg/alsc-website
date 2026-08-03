@@ -64,7 +64,6 @@ export default function ManufacturingPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-16">
-              <span className="label-caps text-secondary uppercase mb-3 block">Production Process</span>
               <h2 id="process-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Six Steps. Zero Shortcuts.
               </h2>
@@ -106,7 +105,6 @@ export default function ManufacturingPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Our Capabilities</span>
               <h2 id="capabilities-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Engineered to Scale
               </h2>
@@ -140,7 +138,6 @@ export default function ManufacturingPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <Reveal direction="left">
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Facility</span>
                 <h2 id="facility-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   One Plant. Every Stage of Scale.
                 </h2>

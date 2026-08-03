@@ -69,7 +69,6 @@ export default function CareersPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Current Openings</span>
               <h2 id="open-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Do Work That Makes a Difference — Literally
               </h2>
@@ -115,7 +114,6 @@ export default function CareersPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Benefits</span>
               <h2 id="benefits-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 Work That Pays Back
               </h2>

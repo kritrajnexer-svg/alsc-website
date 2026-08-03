@@ -70,7 +70,7 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`label-caps transition-colors duration-200 focus-ring pb-1 border-b-2 ${
+                className={`label-caps transition-colors duration-200 focus-ring pt-2 pb-1 border-b-2 ${
                   isActive
                     ? "text-secondary border-secondary"
                     : "text-on-surface-variant hover:text-secondary border-transparent"
@@ -81,7 +81,7 @@ export default function Navbar() {
             );
           })}
           <div className="relative group">
-            <button className="label-caps text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-ring flex items-center gap-1 pb-1 border-b-2 border-transparent">
+            <button className="label-caps text-on-surface-variant hover:text-secondary transition-colors duration-200 focus-ring flex items-center gap-1 pt-2 pb-1 border-b-2 border-transparent">
               More
               <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
@@ -113,7 +113,7 @@ export default function Navbar() {
         <div className="flex items-center gap-4">
           <Link
             href="/contact"
-            className="hidden sm:inline-flex items-center gap-2 px-md py-xs bg-safety-orange text-white label-caps hover:brightness-110 transition-all active:scale-95 focus-ring"
+            className="hidden sm:inline-flex items-center gap-2 px-md py-xs bg-safety-orange text-white label-caps hover:brightness-95 transition-all active:scale-95 focus-ring"
           >
             Request Quote
           </Link>

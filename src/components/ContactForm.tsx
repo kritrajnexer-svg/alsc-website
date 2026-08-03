@@ -120,7 +120,7 @@ export default function ContactForm() {
       </div>
       <button
         type="submit"
-        className="w-full inline-flex items-center justify-center gap-sm px-lg py-3 bg-safety-orange text-white label-caps rounded hover:brightness-110 transition-all active:scale-[0.99] shadow-lg"
+        className="w-full inline-flex items-center justify-center gap-sm px-lg py-3 bg-safety-orange text-white label-caps rounded hover:brightness-95 transition-all active:scale-[0.99] shadow-lg"
       >
         Submit Request for Analysis
         <span className="material-symbols-outlined text-sm">send</span>

@@ -58,10 +58,7 @@ export default function Hero() {
               loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            <Link
-              href="/products"
-              className="btn-primary glow-pulse"
-            >
+            <Link href="/products" className="btn-primary">
               Explore Our Solutions
               <span className="material-symbols-outlined text-sm">arrow_forward</span>
             </Link>

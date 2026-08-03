@@ -30,6 +30,11 @@ export default function AnimatedCounter({
       return;
     }
 
+    if (!("IntersectionObserver" in window)) {
+      setCount(end);
+      return;
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -57,7 +62,18 @@ export default function AnimatedCounter({
     );
 
     observer.observe(el);
-    return () => observer.disconnect();
+
+    const fallback = setTimeout(() => {
+      if (!animated.current) {
+        animated.current = true;
+        setCount(end);
+      }
+    }, 1500);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(fallback);
+    };
   }, [end, duration]);
 
   return (

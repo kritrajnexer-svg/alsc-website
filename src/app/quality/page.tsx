@@ -86,7 +86,6 @@ export default function QualityPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
             <Reveal direction="left">
               <div>
-                <span className="label-caps text-secondary uppercase mb-3 block">Our Commitment</span>
                 <h2 id="commitment-heading" className="font-display text-display-lg text-navy-900 mb-6 text-balance">
                   Spec Is Non-Negotiable
                 </h2>
@@ -126,7 +125,6 @@ export default function QualityPage() {
           <div className="mb-20">
             <Reveal>
               <div className="text-center mb-12">
-                <span className="label-caps text-secondary uppercase mb-3 block">QC Process</span>
                 <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                   Five Gates. No Exceptions.
                 </h3>
@@ -159,7 +157,6 @@ export default function QualityPage() {
           <div className="mb-20">
             <Reveal>
               <div className="text-center mb-12">
-                <span className="label-caps text-secondary uppercase mb-3 block">Testing Capabilities</span>
                 <h3 className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                   Instruments That Don't Guess
                 </h3>

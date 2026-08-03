@@ -52,7 +52,6 @@ export default function NewsPage() {
         <div className="container-wide">
           <Reveal>
             <div className="text-center mb-12">
-              <span className="label-caps text-secondary uppercase mb-3 block">Latest Updates</span>
               <h2 id="articles-heading" className="font-display text-display-lg text-navy-900 mb-4 text-balance">
                 From the Lab Bench
               </h2>

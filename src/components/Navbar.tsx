@@ -70,6 +70,7 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
+                aria-current={isActive ? "page" : undefined}
                 className={`label-caps transition-colors duration-200 focus-ring pt-2 pb-1 border-b-2 ${
                   isActive
                     ? "text-secondary border-secondary"
@@ -87,7 +88,7 @@ export default function Navbar() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
               </svg>
             </button>
-            <div className="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-1 group-hover:translate-y-0">
+            <div className="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 translate-y-1 group-hover:translate-y-0 group-focus-within:translate-y-0">
               <div className="bg-white border border-outline-variant rounded-lg p-2 shadow-nav-scrolled min-w-[200px]">
                 {NAV_ITEMS.slice(6).map((item) => {
                   const isActive = pathname.startsWith(item.href);
@@ -95,6 +96,7 @@ export default function Navbar() {
                     <Link
                       key={item.href}
                       href={item.href}
+                      aria-current={isActive ? "page" : undefined}
                       className={`block px-4 py-2.5 label-caps rounded transition-colors duration-200 ${
                         isActive
                           ? "text-secondary bg-surface-container"
@@ -166,6 +168,8 @@ export default function Navbar() {
                 <Link
                   key={item.href}
                   href={item.href}
+                  onClick={() => setMobileOpen(false)}
+                  aria-current={isActive ? "page" : undefined}
                   className={`block px-4 py-3 label-caps rounded transition-colors ${
                     isActive
                       ? "text-secondary bg-surface-container"

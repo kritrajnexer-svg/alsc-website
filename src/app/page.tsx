@@ -133,7 +133,7 @@ export default function Home() {
                   </ul>
                 </div>
                 <Link href="/products" className="inline-flex items-center gap-xs label-caps text-primary hover:text-secondary transition-colors mt-lg">
-                  Learn More <span className="material-symbols-outlined text-sm">open_in_new</span>
+                  Learn More <span className="material-symbols-outlined text-base">open_in_new</span>
                 </Link>
               </div>
             </Reveal>
@@ -256,7 +256,7 @@ export default function Home() {
                 </h2>
               </div>
               <Link href="/news" className="hidden md:flex items-center gap-xs label-caps text-secondary hover:gap-sm transition-all">
-                View All Articles <span className="material-symbols-outlined text-sm">arrow_forward</span>
+                View All Articles <span className="material-symbols-outlined text-base">arrow_forward</span>
               </Link>
             </div>
           </Reveal>
@@ -281,7 +281,7 @@ export default function Home() {
                     </h4>
                     <p className="text-body-sm text-on-surface-variant mb-md line-clamp-2">{article.excerpt}</p>
                     <span className="label-caps text-secondary flex items-center gap-xs">
-                      Read Article <span className="material-symbols-outlined text-sm">arrow_right_alt</span>
+                      Read Article <span className="material-symbols-outlined text-base">arrow_right_alt</span>
                     </span>
                   </div>
                 </Link>

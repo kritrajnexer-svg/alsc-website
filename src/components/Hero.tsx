@@ -60,7 +60,7 @@ export default function Hero() {
           >
             <Link href="/products" className="btn-primary">
               Explore Our Solutions
-              <span className="material-symbols-outlined text-sm">arrow_forward</span>
+              <span className="material-symbols-outlined text-base">arrow_forward</span>
             </Link>
             <Link href="/contact" className="btn-outline-light">
               Request a Quote

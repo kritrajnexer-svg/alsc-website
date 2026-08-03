@@ -198,7 +198,7 @@ export default function ProductCatalog() {
                         <span className="material-symbols-outlined text-[16px] group-hover/link:translate-x-1 transition-transform">picture_as_pdf</span>
                       </a>
                       <span className="p-xs text-primary-fixed-dim hover:text-secondary transition-colors cursor-pointer">
-                        <span className="material-symbols-outlined text-sm">add_circle</span>
+                        <span className="material-symbols-outlined text-base">add_circle</span>
                       </span>
                     </div>
                   </div>
